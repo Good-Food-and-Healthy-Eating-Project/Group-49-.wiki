@@ -15,7 +15,7 @@ This system supports:
 ### Requirements
 - [Personas](Personas)
 - [User Stories](User-Stories)
-- [Job Stories](Job-Stories)
+- [Acceptance criteria](Acceptance-criteria)
 
 ### Design
 - [Wireframes & UI Design](UI-Design)
