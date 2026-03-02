@@ -1,0 +1,41 @@
+# Good Food & Healthy Eating Web App  
+COMP2850 – Group 49  
+
+## Project Overview
+This system supports:
+- Diet monitoring
+- Nutritional feedback
+- Professional-client interaction
+- Home cooking recommendations
+
+---
+
+## Documentation Sections
+
+### Requirements
+- [Personas](Personas)
+- [User Stories](User-Stories)
+- [Job Stories](Job-Stories)
+
+### Design
+- [Wireframes & UI Design](UI-Design)
+- [Database Diagram](Database-Diagram)
+- [Class Diagram](Class-Diagram)
+
+### Development
+- [Testing Strategy](Testing-Strategy)
+- [Technical Decisions](Technical-Decisions)
+
+### Project Management
+- [Meeting Notes](Meeting-Notes)
+- [Retrospectives](Retrospectives)
+- [Project Board]
+
+---
+
+## 👥 Team Members
+- Luca Zeolla
+- Lewis Wiles 
+- Tianqi Wang
+- Henry Wang
+- Fareedah Fashola
