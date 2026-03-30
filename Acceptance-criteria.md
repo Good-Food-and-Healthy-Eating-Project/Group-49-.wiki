@@ -1,4 +1,35 @@
-# Acceptance Criteria
+# Acceptance Criteria - System features
+
+These criteria relate to core system functionality that supports multiple user stories and ensures correct operation of the application.
+---
+
+## Database Implementation
+
+- Given the application is running, when the database is initialised, then all required tables (e.g. Users, Clients, FoodLogs) must be created successfully  
+
+- Given a user signs up, when their details are submitted, then the system must store their data in the Users table  
+
+- Given user preferences are provided, when saved, then they must be stored in the Clients table  
+
+- Given food is logged, when submitted, then entries must be stored in the FoodLogs table with correct relationships  
+
+- Given invalid data is provided, when insertion is attempted, then the system must prevent invalid entries and not crash  
+
+---
+
+## External API Integration (Food Data)
+
+- Given the user searches for a food item, when the query is submitted, then the system must retrieve matching results from the API  
+
+- Given API data is returned, when displayed, then nutritional values must be correctly parsed and shown  
+
+- Given the API is unavailable, when a request is made, then the system must handle the error gracefully  
+
+- Given a food item is selected, when added, then the system must use the API data to populate nutritional fields  
+
+---
+
+# Acceptance Criteria - Features based on User Stories
 
 These acceptance criteria define when each user story is considered complete and directly correspond to the user stories defined for each persona.
 
