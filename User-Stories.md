@@ -24,6 +24,11 @@ As a competitive athlete,
 I want to view weekly nutrition trends,  
 So that I can adjust my intake based on training intensity and performance goals.
 
+## Onboarding Personalisation (Added - Sprint2)
+As a competitive athlete,  
+I want to set my goal during signup,  
+So that the system can tailor nutritional feedback to my performance needs.
+
 ---
 
 # Persona 2 – Professional Nutrition Coach
@@ -67,6 +72,11 @@ As a student who often buys ready-made packaged meals,
 I want to quickly enter branded or pre-packaged foods into my diary,  
 So that I can accurately track my intake without manually estimating values.
 
+## Personalised Setup (Added - Sprint2)
+As a vegan student,  
+I want to provide basic personal information when I sign up,  
+So that the system can better tailor recommendations to my dietary needs.
+
 ---
 
 # Persona 4 – Busy Working Parent
@@ -96,6 +106,11 @@ As a busy parent cooking for a family,
 I want simple, quick recipes with prep time shown,  
 So that I can cook healthy meals without spending too much time.
 
+## Optional Onboarding (Added - sprint2)
+As a busy working parent,  
+I want the option to skip personal setup,  
+So that I can start using the app quickly without unnecessary steps.
+
 ---
 
 # Persona 5 – Undergraduate Student (Weight Loss)
@@ -120,6 +135,10 @@ As a person trying to lose weight,
 I want to view my weight and calorie history over time,  
 So that I can see whether my efforts are working.
 
+## Goal-Based Setup (Added - Sprint2)
+As a person trying to lose weight,  
+I want to set my goal during signup,  
+So that I can receive more relevant calorie guidance and track progress effectively.
 ---
 
 # Persona 6 – Dietician
@@ -157,3 +176,8 @@ So that I feel reassured my information has been recorded correctly.
 As an elderly user,  
 I want to see a straightforward daily summary of my eating habits with clear explanations instead of technical terms,  
 So that I can easily understand whether I am eating healthily.
+
+## Simple Setup Process
+As an elderly user,  
+I want a simple and optional onboarding process,  
+So that I do not feel overwhelmed when first using the system.
