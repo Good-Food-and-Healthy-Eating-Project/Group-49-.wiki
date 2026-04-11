@@ -1,6 +1,57 @@
 # Iterative Development
 
-## Sprint 2 – Personalisation Improvements
+# Food Logging – Feature Evolution
+
+## Version 1 – Basic Food Logging
+Initially, the system allowed users to manually input food entries without any connection to a database. Users would enter details such as the food name and associated nutritional values themselves.
+
+- Simple to implement  
+- High user effort  
+- Prone to input errors and inconsistencies  
+
+---
+
+## Version 2 – Ingredient-Based Logging (Database Integration)
+The system was extended to include a database of ingredients. Users could now select foods from a predefined dataset rather than manually entering all values.
+
+**Reason for change:**
+- Reduce user effort  
+- Improve data accuracy  
+- Standardise nutritional information  
+
+**Impact:**
+- More reliable calorie tracking  
+- Faster input process  
+
+---
+
+## Version 3 – Recipe-Based Logging
+The feature was further enhanced to support pre-made recipes. Users could log entire meals rather than individual ingredients, allowing for a more realistic and efficient representation of eating habits.
+
+**Reason for change:**
+- Reflect real-world user behaviour (users eat meals, not just ingredients)  
+- Improve usability and efficiency  
+
+**Impact:**
+- Reduced friction when logging meals  
+- Better support for complex food entries  
+
+---
+
+## Version 4 – Real-Time Calorie Summary UI
+A UI improvement was introduced where the total calories consumed are displayed on the left-hand side of the interface and update dynamically as food is logged.
+
+**Reason for change:**
+- Provide immediate feedback to users  
+- Improve user awareness of dietary intake  
+
+**Impact:**
+- Enhances user engagement  
+- Supports goal tracking and behaviour change  
+
+---
+
+## Personalisation Improvements
 
 During Sprint 2, the team focused on improving user experience through personalisation. Initial system functionality did not account for individual user needs, which limited the usefulness of feedback, trends, and nutritional advice. Based on persona analysis, we introduced and refined an onboarding quiz feature.
 
