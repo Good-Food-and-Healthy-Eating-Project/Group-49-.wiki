@@ -17,16 +17,18 @@
 
 ### 💬 Feedback:
 
-- “Sign-up was straightforward but not sure what happens next after login”  
-- “No clear indication of what to do first”  
+- "Was no indication of expected password length, so the user didn't know it had to be 8 characters or longer."
+- “No confirmation after sign up or redirection so user was on the same page, unclear if they had successfully signed up”  
+- "User accidentally pushed login instead of signup and there was no option for redirection"
+- "When user entered an incorrect email during login, there was no message signifying that the email was incorrect / wasn't signed up"
 
 ---
 
-### 🔧 Changes made:
+### 🔧 Changes made to be implemented in sprint 2:
 
-- Added clearer redirection after login  
-- Improved wording on login/sign-up pages  
-- Ensured users are directed to a meaningful page after authentication  
+- Added clearer redirection after sign up
+- Improved wording and error feedback messages on login/sign-up pages  
+- Ensured users are directed to a login after sign up
 
 ---
 
@@ -46,21 +48,21 @@
 
 ---
 
-### 💬 Feedback:
+### Feedback:
 
 - “Adding food worked but felt slightly unclear what was saved”  
 - “Would like confirmation after adding food”  
 
 ---
 
-### 🔧 Changes made:
+### Changes made:
 
-- Added confirmation feedback after food submission  
+- Add confirmation feedback after food submission  
 - Improved clarity of displayed food entries  
 
 ---
 
-### 🎯 Impact:
+### Impact:
 
 - Increased confidence in system actions  
 - Improved clarity of stored data  
@@ -71,14 +73,14 @@
 
 **Task:**  
 - Browse recipes  
-- Understand basic recipe information  
+- See recipes 
 
 ---
 
 ### 💬 Feedback:
 
-- “Recipes were visible but lacked detail”  
-- “Layout felt basic but usable”  
+- “Page was very clunky wasnt sure what to do as not much functionality"  
+- “Layout felt basic and not useful”  
 
 ---
 
