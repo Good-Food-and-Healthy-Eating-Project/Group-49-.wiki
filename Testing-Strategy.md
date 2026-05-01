@@ -1,5 +1,3 @@
-## Testing Strategy
-
 We used a combination of unit and integration tests.
 
 Unit tests were used to validate individual components such as:
