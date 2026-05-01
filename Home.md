@@ -19,6 +19,7 @@ This system supports:
 - [Design Evolution / Iterative Development](Iterative-Development)
 - [Acceptance criteria](Acceptance-criteria)
 - [Requirements Evolution & Testing strategy](Requirements-Evolution)
+- [Sprints + Sprint review/ feedback and changes](Sprint-Planning)
 
 ### Design
 - [Wireframes & UI Design](UI-Design)
