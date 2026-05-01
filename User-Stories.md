@@ -1,7 +1,3 @@
-# User Stories
-
----
-
 # Persona 1 – Competitive Athlete
 
 ## Macro Comparison
