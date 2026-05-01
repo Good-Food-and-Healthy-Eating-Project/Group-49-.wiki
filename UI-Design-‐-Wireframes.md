@@ -56,14 +56,57 @@ In the final iteration we used the left over space on the left for the save meal
 ## Login
 
 ### Iteration 1
-<!-- Add image here -->
+<img width="419" height="242" alt="V1" src="https://github.com/user-attachments/assets/1f9e3548-26b0-462c-bdf6-190c13c00910" />
 
 ### Annotations
+This was the basic login page which had two large entry columns for email and password and login button under. Through our UX testing we quickly came to realise that is a user pressed on login but didnt have an account they would be stuck on this page so in next iteration we addressed this. 
 
 ### Iteration 2
-<!-- Add image here -->
+<img width="437" height="248" alt="V2" src="https://github.com/user-attachments/assets/74f3e439-5e61-4f11-8bf4-e123f696178a" />
 
 ### Annotations
+In this iteration, we formalised the layout to make the page look more structured and easier to follow. The main improvement was adding a message at the bottom of the login page with a link to the sign-up page. This meant that if a user selected Login from the landing page but did not already have an account, they could easily move to the correct page without having to go back manually. This improved the user journey because it gave users a clear alternative action if they were on the wrong page. It also reduced confusion and made the login page more user-friendly, as new users were not left stuck if they realised they needed to create an account first. 
 
 
 ---
+
+## Sign Up Pages
+
+### Iteration 1
+<img width="425" height="244" alt="V1" src="https://github.com/user-attachments/assets/92664a55-d2b4-4322-8b44-c817c3da8fb8" />
+
+### Annotations
+Used same improvements as we did to login page 
+
+### Iteration 2
+<img width="437" height="243" alt="V2" src="https://github.com/user-attachments/assets/870d82c5-39b6-4561-946f-72d719accaba" />
+
+### Annotations
+Added another large button under signup to give user to sign up as professional. This was because similar to the feedback from the UX testing from login, we played more attention to navigation and found if a user went to sign up intending to be a professional but pressed normal sign up they would be able to go back to landing page so had an option to sign up as a professional here. We did realise at the end of the project that a user could bypass the checkbox check by navigating this way but didn't get time to update this. 
+
+
+## Professional Sign-Up Page
+
+### Iteration 1 
+<img width="428" height="250" alt="ProfV1" src="https://github.com/user-attachments/assets/e536fd83-e3e8-43c8-87ce-e3469c0e91d6" />
+
+### Annotations
+This was the same as the user sign up page just displaying a different message.
+
+---
+
+
+## Food Diary
+
+### Iteration 1 
+
+<!-- Add image here -->
+
+### Annotations
+
+
+### Iteration 2 ( details page )
+
+<!-- Add image here -->
+
+### Annotations
