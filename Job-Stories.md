@@ -1,7 +1,3 @@
-# Job Stories
-
----
-
 # Persona 1 – Competitive Athlete
 
 ## Macro Comparison  
@@ -46,8 +42,6 @@
 **I want to** see clear indicators of missing or incomplete logs,  
 **So I can** follow up and maintain accountability.
 
----
-
 # Persona 3 – Vegan, Gluten-Free Student
 
 ## Dietary Meal Suggestions  
@@ -74,8 +68,6 @@
 **When** I create an account,  
 **I want to** provide basic personal information,  
 **So that** recommendations can be tailored to my dietary needs.
-
----
 
 # Persona 4 – Busy Working Parent
 
@@ -109,8 +101,6 @@
 **I want to** skip setup if needed,  
 **So I can** start using it immediately.
 
----
-
 # Persona 5 – Undergraduate Student (Weight Loss)
 
 ## Daily Food Logging  
@@ -138,8 +128,6 @@
 **I want to** define my weight loss goal,  
 **So that** I receive relevant guidance.
 
----
-
 # Persona 6 – Dietician
 
 ## Filter Client Diaries  
@@ -156,8 +144,6 @@
 **When** advising clients,  
 **I want to** send recommendations based on their logged data,  
 **So I can** provide relevant and actionable advice.
-
----
 
 # Persona 7 – Elderly User
 
