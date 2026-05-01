@@ -15,6 +15,7 @@ This system supports:
 ### Requirements
 - [Personas](Personas)
 - [User Stories](User-Stories)
+- [Job Stories](Job-Stories)
 - [User Stories -> feature mapping](User-Stories-feature-mapping)
 - [Design Evolution / Iterative Development](Iterative-Development)
 - [Acceptance criteria](Acceptance-criteria)
