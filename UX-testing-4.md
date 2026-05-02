@@ -1,9 +1,8 @@
 ## Sprint 4 – UX Testing
 
-### Test 1 – Login and log food
+### Test 1 – 
 
 **Date:**  
-22/03/2026
 
 **Participants:**  
 1 user (student unfamiliar with the system)
@@ -17,7 +16,7 @@
 
 ---
 
-### Changes made to be implemented in sprint 2:
+### Changes made to be implemented in sprint 4:
 
 ---
 
@@ -25,4 +24,4 @@
 
 
 
-## Sprint 2 UX Summary
+## Sprint 4 UX Summary
