@@ -1,6 +1,6 @@
 ## Sprint 4 – UX Testing
 
-### Test 1 – 
+### Test 1 – client selects professional
 
 **Date:**  
 
