@@ -1,4 +1,6 @@
 ## Sprint 1 
+
+### Aims
 - Aiming for an MVP 
 - User can sign up then login and see basic recipes as well as add food and view added food
 ### Details:
