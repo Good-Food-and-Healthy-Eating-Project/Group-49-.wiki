@@ -118,14 +118,27 @@ This was also the only iteration of the details page because it used the same la
 ## Professionals Select Page
 
 ### Iteration 1 
-
-<!-- Add image here -->
+<img width="449" height="290" alt="V1" src="https://github.com/user-attachments/assets/5cabdbc2-ab71-4288-918a-75024157ed72" />
 
 ### Annotations
+This was the first iteration of the page and used the standard navigation bar to keep the layout consistent with the rest of the application. The page included a large heading/message to clearly explain its purpose to the user. Professional accounts were displayed in a grid layout, with each card showing the professional’s name, bio, organisation, and job title. This made it easier for clients to compare professionals before making a selection. Each card also included a large Select button so the main action was clear and easy to identify. During UX testing, a user pointed out that after pressing Select, there was no confirmation message. This caused confusion because they were unsure whether their choice had been saved. This issue was addressed in Iteration 2 by adding clearer feedback after selection. 
 
 
 ### Iteration 2
+<img width="459" height="292" alt="V2" src="https://github.com/user-attachments/assets/4bfd5587-06e9-4c11-8361-9b6b0f548d87" />
+
+### Annotations
+In this iteration, we addressed the issue found during UX testing by adding clearer feedback after a professional was selected. The page now shows which professional the user has chosen and displays a success message, making it clear that the selection has worked. We also added an Unselect button so users can unlink from their current professional if needed. This improved the UI because users were no longer locked into one choice and could easily change their selection without confusion. 
+
+
+---
+
+
+## 
+
+### Iteration 1 
 
 <!-- Add image here -->
 
 ### Annotations
+
