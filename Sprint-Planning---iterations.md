@@ -17,12 +17,9 @@ This resulted in a staged development process, where the system evolved from a b
 
 ## Implemented Features
 - User login and sign up  
-- Basic food logging (add and view food)  
 - Basic recipe viewing  
 
 ## User Stories Addressed
-- Daily Food Logging (Weight Loss Persona)  
-- Daily Calorie Total (Weight Loss Persona)  
 - Fast Food Search (Busy Parent)  
 - Quick Recipes (basic viewing only)  
 
@@ -50,7 +47,7 @@ More advanced features such as personalisation, macro tracking, and professional
 # Sprint 2 – Personalisation & Improved Tracking
 
 ## Implemented Features
-- More detailed food logging and food diary  
+- food logging and food diary  
 - Ability to add existing recipes  
 - Optional onboarding quiz for goal setting to calculate recommended food intake according to nutritional guidelines
 
