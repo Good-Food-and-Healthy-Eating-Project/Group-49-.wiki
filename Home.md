@@ -21,6 +21,8 @@ This system supports:
 - [Acceptance criteria](Acceptance-criteria)
 - [Requirements Evolution & Testing strategy](Requirements-Evolution)
 - [Sprints + Sprint review/ feedback and changes](Sprint-Planning)
+- [Accessibility considerations + WCAG testing](Accessibility-Changes)
+
 
 ### Design
 - [Wireframes & UI Design](UI-Design)
