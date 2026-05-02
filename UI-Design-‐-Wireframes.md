@@ -161,3 +161,14 @@ In this iteration, we addressed the issue found during UX testing by adding clea
 
 ### Annotations
 
+
+---
+
+
+## Profile
+
+### Iteration 1 
+<img width="445" height="311" alt="PROFILE" src="https://github.com/user-attachments/assets/0472f01d-2784-4912-b213-00a6f8fa720e" />
+
+### Annotations
+This was the profile page design. The layout was split into two main sections, with the user’s current profile information shown at the top and the editable form fields placed below. This made the page easier to understand because users could first see their existing details before choosing what to update. The input boxes were large and clearly spaced out, making the form easier to read and complete. Each field had a clear label, such as height, weight, age, gender, and goal, so the user knew exactly what information was being requested. The update button is a large size. Overall, the UI focused on clear structure, readable spacing, and making profile updates straightforward.
