@@ -43,7 +43,7 @@ This was the first iteration of the food input page. The UI was designed with a 
 <img width="445" height="247" alt="V2" src="https://github.com/user-attachments/assets/a865b60d-cb79-4a0a-9d81-91ed9c6192f9" />
 
 ### Annotations
-As mentioned in the first iteration we left space on the left. In this iteration we added macro details to the display and also a reset button below so when the diary feature was added they can reset and and a different meal for different time of day for example. 
+As mentioned in the first iteration we left space on the left. In this iteration we added macro details to the display and also a reset button below so when the diary feature was added they can reset and and a different meal for different time of day for example. This feature was feedback from a user in a UX test.
 
 ### Iteration 3
 <img width="451" height="272" alt="V3" src="https://github.com/user-attachments/assets/42760b5f-e7a3-430f-827e-36b69a07146a" />
