@@ -24,7 +24,7 @@
 
 ---
 
-### 🔧 Changes made to be implemented in sprint 2:
+### Changes made to be implemented in sprint 2:
 
 - Added clearer redirection after sign up
 - Improved wording and error feedback messages on login/sign-up pages  
