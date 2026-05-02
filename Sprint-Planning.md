@@ -34,19 +34,26 @@
 ## Sprint 3
 
 ### Aims
+- Professionals can sign up, connect  with clients who selected them and communicate  to clients and clients can see diet trends on dashboard. 
 
 ### Details:
-### UX testing after sprint
-[UX testing sprint 3](UX-testing-3)
-
----
+- Professional Authentication / login signup
+- Select professional page
+- Messaging system
+- diet trends on dashboard
 
 
 ## Sprint 4
 
 ### Aims
+- Professionals can login and have a different dashboard to clients , where they can message clients. Extras: Clients can rate recipes and update landing page UI 
 
 ### Details:
+- Improved landing page UI making professional signup clear
+- Professional dashboard
+- Continue messaging system
+- Recipe Reviews
+
 ### UX testing after sprint
 [UX testing sprint 4](UX-testing-4)
 
