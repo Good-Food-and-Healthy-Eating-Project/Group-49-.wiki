@@ -93,6 +93,25 @@ Added another large button under signup to give user to sign up as professional.
 ### Annotations
 This was the same as the user sign up page just displaying a different message.
 
+
+## Quiz added on signup
+
+### Iteration 1 
+<img width="430" height="316" alt="quiz" src="https://github.com/user-attachments/assets/0d1222cc-57ee-4e7a-9312-37d6edfa7621" />
+
+### Annotations
+This was the only iteration of the user quiz page. The design used large input boxes for each required field, making the form easier to read and complete. Each input was clearly labelled so the user could understand what information was needed without confusion. A clear Continue button was placed at the bottom of the page to guide the user to the next step after completing the form. Overall, the UI focused on simplicity, readability, and making the quiz easy to follow. 
+
+
+## professional profile added on signup 
+
+### Iteration 1 
+<img width="445" height="311" alt="profprofile" src="https://github.com/user-attachments/assets/19ef20f8-9e60-4e15-be23-ae25ba69a7ae" />
+
+### Annotations
+Similar to the user quiz the design used large input boxes for each field, make it easier to complete and was clearly labelled. Again the UI focused on simplicity, readability, and making the quiz easy to follow. 
+
+
 ---
 
 
