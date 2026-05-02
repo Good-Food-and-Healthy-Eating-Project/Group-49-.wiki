@@ -63,9 +63,6 @@
 
 ---
 
-
-## Sprint 4 UX Summary
-
 ## Sprint 4 UX Summary
 
 Sprint 4 UX testing focused on improving feedback, control, and clarity across the more developed parts of the application. The feedback showed that users needed clearer confirmation when selecting a professional, better control over changing that selection, and a cleaner layout for important action buttons. In response, we added a success message and displayed the currently selected professional so users could clearly see that their choice had been saved. We also added an Unselect button, allowing users to unlink from a professional and choose another if needed. The save foods feature was also fixed so users could properly save their logged foods. This made the food log more reliable because users could trust that their selected foods would be stored correctly. Overall, these changes made the application easier to understand, reduced user confusion, improved data saving, and gave users more control over their actions.
