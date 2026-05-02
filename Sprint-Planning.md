@@ -1,11 +1,14 @@
 ## Sprint 1 
 
 ### Aims
-- Aiming for an MVP 
-- User can sign up then login and see basic recipes as well as add food and view added food
+- Aiming for an Minimal viable product
+- User can sign up then login and see basic recipes.
 ### Details:
-- This needed a database setup
-- Testion following it 
+- Database setup
+- User Authentication
+- Recipes page
+- General client dash to navigate to recipes page
+
 ### UX testing after sprint
 [UX testing sprint 1](UX-testing-1)
 
