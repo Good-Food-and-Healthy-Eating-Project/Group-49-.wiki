@@ -99,13 +99,32 @@ This was the same as the user sign up page just displaying a different message.
 ## Food Diary
 
 ### Iteration 1 
+<img width="443" height="265" alt="V1" src="https://github.com/user-attachments/assets/7de24cd1-a2f8-4eb5-aebe-01360322201c" />
+
+### Annotations
+We did not create any further design iterations for this page because the first layout already met the main UI requirements clearly. It used the default navigation bar at the top to keep the page consistent with the rest of the application and allow users to move between sections easily. The page included a dropdown selection box for choosing the week, which kept the layout compact instead of displaying too much information at once. Below this, another dropdown-style section showed each day with a rough summary of the user’s daily macros. This made the information easier to scan because users could quickly compare days without needing to open every food log individually. Each day included a View Details button, which allowed users to access a more detailed breakdown only when they needed it. This helped keep the main page clean and avoided overwhelming the user with too much data immediately. Overall, the design focused on keeping weekly food log information organised, readable, and easy to navigate. 
+
+
+### Iteration 2 ( details page )
+<img width="448" height="291" alt="Details" src="https://github.com/user-attachments/assets/1fdd35f2-a20d-4b1a-aafe-40b995c5f403" />
+
+### Annotations
+This was also the only iteration of the details page because it used the same layout style as the food diary page. This helped keep the design consistent across the application, meaning users did not have to learn a completely new layout when moving from the weekly diary view to the detailed daily view. The page included a summary section at the top, allowing users to quickly see the overall macro totals for that day before looking at individual meals. Below the summary, a dropdown section displayed each logged meal. Each meal included the meal type, the foods added to that meal, and the macros for each individual food item. This layout made the page more organised and prevented the user from being shown too much information all at once ( this was a goal from a user story ) This design was useful because it allowed users to clearly see where specific macros were coming from. For example, if their protein, fat, or carbohydrate intake was high, they could identify which food items contributed to that total. Overall, the UI focused on consistency, clear information hierarchy, and making detailed food data easier to understand. 
+
+
+---
+
+
+## Professionals Select Page
+
+### Iteration 1 
 
 <!-- Add image here -->
 
 ### Annotations
 
 
-### Iteration 2 ( details page )
+### Iteration 2
 
 <!-- Add image here -->
 
