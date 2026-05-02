@@ -173,19 +173,21 @@ This was the profile page design. The layout was split into two main sections, w
 ## Client Dashboard
 
 ### Iteration 1 
-
-<!-- Add image here -->
-
-### Annotations
-
-
-### Iteration 2 profile
+<img width="438" height="262" alt="V1" src="https://github.com/user-attachments/assets/2366dc6e-a45b-422d-af3a-4b3ba353d2b3" />
 
 ### Annotations
+In the first iteration, we used the standard navigation bar to maintain consistency across the application and make it easy for users to move between pages. At this stage of the project, the page only displayed the user’s daily calorie goal. This was shown in a large, separate section so it was clearly visible and easy for the user to understand straight away. We were still deciding whether to add recipe suggestions, a weekly summary, or a progress bar/trend feature to improve the page further. Overall, this iteration focused on keeping the UI simple while leaving space for future features. 
 
-
-### Iteration 3 Layout
+### Iteration 2
+<img width="457" height="270" alt="V2" src="https://github.com/user-attachments/assets/39410213-275e-4fad-9a0e-d967db38d0f0" />
 
 ### Annotations
+In this iteration, we added the next main feature to the dashboard. We chose to include diet trends instead of a recipe of the week because it provided more useful feedback for the user. The diet trends section allowed users to quickly see which days during the month they met their goals, rather than needing to manually check several weeks in the food diary. We also kept space available for future daily progress bars, as this was still planned as a possible improvement to make goal progress easier to understand visually. During UX testing, a user explained that they needed a way to change the information they entered in the quiz, as this would affect their goals and recommendations. This feedback showed that users needed more control over their personal details, so we addressed this in the next iteration by adding a profile page. 
+
+### Iteration 3 
+<img width="459" height="278" alt="V3" src="https://github.com/user-attachments/assets/937257fd-ee0f-4e63-ba1c-4aebc967316f" />
+
+### Annotations
+In the final iteration, we added a Profile button to the navigation bar. This update was also applied across all other pages that used the standard navigation bar, keeping the UI consistent throughout the application. The Profile page allowed users to update their personal information and goals when needed. We also added progress bars and personalised guidance to the remaining space on the dashboard. This made the dashboard more useful because users could quickly see their progress and receive guidance without needing to visit multiple pages.  The three main features on the page were separated into their own clearly labelled sections. This improved readability and made the layout easier to follow, as users could quickly understand what each section was showing. 
 
 ---
