@@ -17,8 +17,10 @@
 ## Sprint 2
 
 ### Aims
+- Users can navigate from landing page to dashboard, see nutritional summary of added food and view past food entries.
 
 ### Details:
+- Food Input Page
 ### UX testing after sprint
 [UX testing sprint 2](UX-testing-2)
 
