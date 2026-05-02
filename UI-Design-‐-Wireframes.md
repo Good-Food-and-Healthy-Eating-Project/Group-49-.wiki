@@ -134,7 +134,7 @@ In this iteration, we addressed the issue found during UX testing by adding clea
 ---
 
 
-## 
+## Client Dashboard
 
 ### Iteration 1 
 
