@@ -46,13 +46,14 @@
 ## Sprint 4
 
 ### Aims
-- Professionals can login and have a different dashboard to clients , where they can message clients. Extras: Clients can rate recipes and update landing page UI 
+- Professionals can login and have a different dashboard to clients , where they can message clients. Clients can save meals to log again easily. Extras: Clients can rate recipes and update landing page UI 
 
 ### Details:
 - Improved landing page UI making professional signup clear
 - Professional dashboard
 - Continue messaging system
 - Recipe Reviews
+- Save meal feature
 
 ### UX testing after sprint
 [UX testing sprint 4](UX-testing-4)
