@@ -15,7 +15,7 @@
 
 ---
 
-### 💬 Feedback:
+### Feedback:
 
 - "Was no indication of expected password length, so the user didn't know it had to be 8 characters or longer."
 - “No confirmation after sign up or redirection so user was on the same page, unclear if they had successfully signed up”  
@@ -32,7 +32,7 @@
 
 ---
 
-### 🎯 Impact:
+### Impact:
 
 - Improved user onboarding experience  
 - Reduced confusion after login  
@@ -69,7 +69,7 @@
 
 ---
 
-## 🧪 Test 3 – Recipe Viewing
+## Test 3 – Recipe Viewing
 
 **Task:**  
 - Browse recipes  
@@ -84,20 +84,20 @@
 
 ---
 
-### 🔧 Changes made:
+### Changes made:
 
 - Improved formatting of recipe display  
 - Adjusted layout for better readability  
 
 ---
 
-### 🎯 Impact:
+### Impact:
 
 - Improved readability of content  
 - Better user engagement with recipes  
 
 ---
 
-## 🔁 Sprint 1 UX Summary
+## Sprint 1 UX Summary
 
 UX testing in Sprint 1 focused on validating core MVP functionality, including authentication, food logging, and recipe browsing. Feedback highlighted issues with clarity and user flow, which led to improvements in navigation, feedback messages, and interface structure. These changes established a stronger foundation for further iterations in later sprints.
