@@ -49,7 +49,15 @@ As mentioned in the first iteration we left space on the left. In this iteration
 <img width="451" height="272" alt="V3" src="https://github.com/user-attachments/assets/42760b5f-e7a3-430f-827e-36b69a07146a" />
 
 ### Annotations
-In the final iteration we used the left over space on the left for the save meal feature. We put all the utility oriented featured under the displayed calories area so if a user was on only keyboard , tab would bring that to that section after viewing calories and macros. Also on the right we added another section where saved meals would be displayed which was designed in the same was as add recipe or food for consistency. 
+In this iteration we used the left over space on the left for the save meal feature. We put all the utility oriented featured under the displayed calories area so if a user was on only keyboard , tab would bring that to that section after viewing calories and macros. Also on the right we added another section where saved meals would be displayed which was designed in the same was as add recipe or food for consistency. 
+
+
+### Iteration 4
+<img width="457" height="271" alt="V4" src="https://github.com/user-attachments/assets/9722aeba-7b0a-4095-b5f2-624d4ccb207b" />
+
+### Annotations
+This is the final iteration of the page, updated based on UX feedback. A user stated that placing all the utility buttons on the left, outside the main display box, made the page look messy and less professional. To improve the UI, the buttons were moved into a cleaner and more organised layout. For example, Add to Diary was moved higher up because it is one of the main actions users are expected to use on this page. These changes improved the visual structure of the page and made the interface feel more polished. They also helped guide the user toward the most important actions first, making the page easier and more practical to use. 
+
 
 ---
 
