@@ -24,7 +24,7 @@
 - Food Diary page
 - Landing page
 - Continue recipes page
-- Testing
+- Testing new features
 
 ### UX testing after sprint
 [UX testing sprint 2](UX-testing-2)
@@ -41,6 +41,7 @@
 - Select professional page
 - Messaging system
 - diet trends on dashboard
+- Testing new features
 
 
 ## Sprint 4
@@ -54,6 +55,7 @@
 - Continue messaging system
 - Recipe Reviews
 - Save meal feature
+- Testing new features
 
 ### UX testing after sprint
 [UX testing sprint 4](UX-testing-4)
@@ -64,7 +66,15 @@
 ## Sprint 5
 
 ### Aims
+- Sprint 5 focused on finalising and improving the application by adding profile editing, testing newly implemented features, refining front-end text, completing the client and professional quiz functionality.
 
 ### Details:
+- Added client quiz and professional info input
+- Testing new features
+- Refining front end
+- Profile page
+
 ### UX testing after sprint
 [UX testing sprint 5](UX-testing-5)
+
+## Extras
