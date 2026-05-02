@@ -21,6 +21,11 @@
 
 ### Details:
 - Food Input Page
+- Food Diary page
+- Landing page
+- Continue recipes page
+- Testing
+
 ### UX testing after sprint
 [UX testing sprint 2](UX-testing-2)
 
