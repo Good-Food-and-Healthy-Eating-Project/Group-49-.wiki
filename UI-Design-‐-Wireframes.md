@@ -188,6 +188,10 @@ In this iteration, we added the next main feature to the dashboard. We chose to 
 <img width="459" height="278" alt="V3" src="https://github.com/user-attachments/assets/937257fd-ee0f-4e63-ba1c-4aebc967316f" />
 
 ### Annotations
-In the final iteration, we added a Profile button to the navigation bar. This update was also applied across all other pages that used the standard navigation bar, keeping the UI consistent throughout the application. The Profile page allowed users to update their personal information and goals when needed. We also added progress bars and personalised guidance to the remaining space on the dashboard. This made the dashboard more useful because users could quickly see their progress and receive guidance without needing to visit multiple pages.  The three main features on the page were separated into their own clearly labelled sections. This improved readability and made the layout easier to follow, as users could quickly understand what each section was showing. 
+In this iteration, we added a Profile button to the navigation bar. This update was also applied across all other pages that used the standard navigation bar, keeping the UI consistent throughout the application. The Profile page allowed users to update their personal information and goals when needed. We also added progress bars and personalised guidance to the remaining space on the dashboard. This made the dashboard more useful because users could quickly see their progress and receive guidance without needing to visit multiple pages.  The three main features on the page were separated into their own clearly labelled sections. This improved readability and made the layout easier to follow, as users could quickly understand what each section was showing. 
 
+
+### Iteration 4
+
+### Annotations
 ---
