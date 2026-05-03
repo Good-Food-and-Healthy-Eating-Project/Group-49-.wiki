@@ -183,7 +183,7 @@ Compared to previous sprints, communication was weaker because the sprint took p
 
 ---
 
-## 4. Actions for Next Sprint
+## Actions for Next Sprint
 
 - Review the UI across all pages to make sure the design is consistent.
 - Check that similar features use the same layout and styling.
@@ -194,7 +194,7 @@ Compared to previous sprints, communication was weaker because the sprint took p
 
 ---
 
-## 5. Team Process Reflection
+## Team Process Reflection
 
 **Communication:** 6/10  
 Communication was weaker than previous sprints because of the Easter break, which caused some confusion around consistency and design decisions.
