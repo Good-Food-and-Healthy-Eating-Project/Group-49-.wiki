@@ -4,6 +4,7 @@ This section explains which user stories were changed or updated throughout the 
 
 ---
 
+
 ## 1. Micronutrient Tracking Changed to Macro Tracking
 
 ### Original User Story
@@ -18,11 +19,7 @@ This section explains which user stories were changed or updated throughout the 
 
 ### Justification
 
-Towards the end of the project, after the food log page had already been created to display calories, protein, fats, and carbohydrates, we decided that adding detailed micronutrient tracking, such as iron and vitamin D, would make the feature more complex than necessary.
-
-The main purpose of the application is to help users track their daily food intake in a simple and understandable way. For the average user, macro tracking is more useful because it directly supports common goals such as weight loss, muscle gain, maintenance, and general sports performance.
-
-Adding micronutrients would require more detailed food data and could make the page harder to read and use. Because of this, we changed the user story to focus on macros, as this better matched the features already implemented and kept the application practical, clear, and relevant to most users.
+Towards the end of the project, after the food log page had already been created to display calories, protein, fats, and carbohydrates, we decided that adding detailed micronutrient tracking, such as iron and vitamin D, would make the feature more complex than necessary. The main purpose of the application is to help users track their daily food intake in a simple and understandable way. For the average user, macro tracking is more useful because it directly supports common goals such as weight loss, muscle gain, maintenance, and general sports performance. Adding micronutrients would require more detailed food data and could make the page harder to read and use. Because of this, we changed the user story to focus on macros, as this better matched the features already implemented and kept the application practical, clear, and relevant to most users.
 
 ---
 
@@ -38,8 +35,61 @@ Adding micronutrients would require more detailed food data and could make the p
 
 ### Justification
 
-This feature was developed towards the end of the project, so we decided to reduce the scope to something more realistic within the remaining timeframe.
+This feature was developed towards the end of the project, so we decided to reduce the scope to something more realistic within the remaining timeframe. The original idea included broader functionality, such as allowing trainers to add notes to client food logs or pin advice directly onto a client’s dashboard. While this would have been useful, it would have required more time to design, implement, test, and integrate properly. Instead, we changed the feature to a messaging system, which still allows communication between the trainer and client but in a simpler and more achievable way. This kept the feature useful while making sure it could be completed to a good standard within the time available.
 
-The original idea included broader functionality, such as allowing trainers to add notes to client food logs or pin advice directly onto a client’s dashboard. While this would have been useful, it would have required more time to design, implement, test, and integrate properly.
+--- 
 
-Instead, we changed the feature to a messaging system, which still allows communication between the trainer and client but in a simpler and more achievable way. This kept the feature useful while making sure it could be completed to a good standard within the time available.
+## 3. Weekly overview to Monthly
+
+### Original User Story
+
+>As someone trying to lose weight,
+I want to see a simple weekly calorie summary,
+So that I can understand whether I am staying within my calorie target.
+
+### Updated User Story
+
+>I want to see a simple weekly and monthly calorie summary,
+So that I can understand whether I am staying within my calorie target.
+
+### Justification
+This user story was updated to include weekly and monthly summaries. The original story only focused on a weekly summary, which is useful for short-term tracking, but calorie and weight-related goals are usually long-term. Because of this, adding a monthly summary gives users a wider view of their progress over time. The monthly summary would help users identify longer term patterns, such as whether they are consistently staying within their calorie target across several weeks. This makes the feature more useful because users can track both their short-term weekly progress and their longer-term monthly progress in one system.
+
+---
+
+
+
+## 4. Affordability
+
+### Original User Story
+
+> As a vegan, gluten-free student,
+I want to find affordable meal suggestions that match my dietary restrictions,
+So that I can eat healthily without exceeding my budget.
+
+### Updated User Story
+
+> As a vegan, gluten-free student, i want to find meal suggestions  that match my dietary restrictions,
+So that I can eat healthily without exceeding my budget.
+
+### Justification
+This user story was updated because the recipe API planned for the project did not include affordability or pricing data. Because this data was not available, the system would not be able to check whether a meal was affordable or within a student’s budget. For this reason, the user story was changed to focus on vegan and gluten-free meal suggestions instead. This would still support the user’s dietary restrictions and would be more realistic to implement within the recipe page using the data available from the API.
+
+---
+
+## 5. Dietician seeing client summaries
+
+### Original User Story
+
+> As a dietician,
+I want summaries of clients’ nutrient intake and eating patterns over time,
+So that I can detect nutritional deficiencies and unhealthy trends based on evidence
+
+### Updated User Story
+
+> As a dietician, I want to see monthly summary of my clients and eating patterns over time,
+So that I can detect how progress is going based if they are hitting there goals.
+
+### Justification
+This user story was updated because the original version was too broad and focused on detecting nutritional deficiencies, which would require more detailed nutrient tracking than the application was planned to include. Since the system mainly focuses on calories and macros, it would be more realistic to base progress tracking on whether clients are meeting their goals. A monthly summary would be more suitable because diet and progress changes are usually tracked over a longer period of time, rather than from a single day or week. This would allow the dietician to see clearer patterns in the client’s eating behaviour and understand whether they are consistently hitting their targets. This updated story also better matches the features developed in the application so far, as it focuses on goal progress and eating patterns instead of detailed clinical nutrient analysis.
+
