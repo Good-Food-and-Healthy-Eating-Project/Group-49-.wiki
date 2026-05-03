@@ -1,5 +1,3 @@
-#Testing Report
-
 ## Testing Environment
 
 - Testing Framework: JUnit 5
