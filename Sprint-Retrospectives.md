@@ -110,7 +110,6 @@ The team worked together well, but coding style and formatting consistency still
 
 **Sprint:** 3  
 **Date:** 16/04/2026  
-**Facilitator:**  
 **Attendees:** Everyone  
 
 ---
@@ -127,13 +126,13 @@ The team continued to communicate well through Teams and regular meetings throug
 
 ---
 
-## 3. What Did Not Go Well / Key Issues
+## What Did Not Go Well / Key Issues
 
 The main issue in this sprint was that the features were more complex than expected, so not everything was completed within the planned sprint timeframe. This slightly broke the weekly sprint goal structure because the team had been too ambitious with the amount of work planned. However, the team recognised that these were harder features and that two weeks was still a fair amount of time to complete them properly. There were also some file organisation issues, such as accidentally having two routing folders, which made the project structure less clean. These organisation problems were identified and cleaned up in the next sprint.
 
 ---
 
-## 4. Actions for Next Sprint
+## Actions for Next Sprint
 
 - Continue development on any unfinished Sprint 3 features.
 - Be more realistic when planning complex features.
@@ -144,7 +143,7 @@ The main issue in this sprint was that the features were more complex than expec
 
 ---
 
-## 5. Team Process Reflection
+## Team Process Reflection
 
 **Communication:** 7/10  
 The team still communicated through Teams and meetings, but communication could have been slightly better due to the complexity of the sprint.
@@ -154,3 +153,54 @@ Tasks were distributed well, and team members were able to work independently wi
 
 **Collaboration:** 7.5/10  
 The team collaborated well overall, but file organisation and planning could have been improved.
+
+
+---
+
+# Sprint 4 Retrospective
+
+**Sprint:** 4  
+**Date:** 29/04/2026   
+**Attendees:** Everyone  
+
+---
+
+##  Sprint Overview
+
+Sprint 4 did not have one main theme, as the remaining features were spread across different areas of the application. The team worked on improving the landing page UI to make professional sign-up clearer, developing the professional dashboard, continuing the messaging system, adding recipe reviews, creating the save meal feature, and testing new features.
+
+---
+
+## What Went Well and Should Continue
+
+This sprint was planned just before the easter break, so the team assigned a larger amount of work than usual. This was because it would have been difficult to plan another sprint properly while everyone was away during the break. Even though the sprint was larger, the tasks were still organised so that team members could work independently without depending too much on others. The team continued to communicate through teams when possible, and development still moved forward well. We also continued using ktlint and detekt checks, along with clearer commit messages, which helped keep the codebase more consistent than in earlier sprints. Overall, a good amount of work was completed during this sprint, especially considering the reduced communication during the Easter break.
+
+---
+
+## What Did Not Go Well / Key Issues
+
+Compared to previous sprints, communication was weaker because the sprint took place during the easter break. This caused some confusion around feature consistency and UI design, as not everyone was able to check in as regularly. Some features were developed slightly differently than expected which meant there were small inconsistencies that needed to be fixed when we returned. However, because many features were completed during the sprint, the team still had time afterwards to review the app pages and make these smaller improvements.
+
+---
+
+## 4. Actions for Next Sprint
+
+- Review the UI across all pages to make sure the design is consistent.
+- Check that similar features use the same layout and styling.
+- Continue using ktlint and detekt before pushing code.
+- Continue using clear commit messages.
+- Test completed features together as a full team to find small issues earlier.
+- Use the next sprint to polish and fix inconsistencies from Sprint 4.
+
+---
+
+## 5. Team Process Reflection
+
+**Communication:** 6/10  
+Communication was weaker than previous sprints because of the Easter break, which caused some confusion around consistency and design decisions.
+
+**Work Distribution:** 9/10  
+Work was distributed well, and tasks were planned so that team members could continue working independently.
+
+**Collaboration:** 7/10  
+The team still collaborated where possible, but the break made it harder to maintain the same level of teamwork as previous sprints.
