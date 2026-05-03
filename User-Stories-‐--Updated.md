@@ -67,6 +67,10 @@ This user story was updated to include weekly and monthly summaries. The origina
 I want to find affordable meal suggestions that match my dietary restrictions,
 So that I can eat healthily without exceeding my budget.
 
+> As a vegan, gluten-free student,
+I want to find affordable meal suggestions that match my dietary restrictions,
+So that I can eat healthily without exceeding my budget.
+
 ### Updated User Story
 
 > As a vegan, gluten-free student, i want to find meal suggestions  that match my dietary restrictions,
@@ -115,3 +119,24 @@ So that I can record my intake using clear nutritional values.
 This user story was updated because branded packaged meals and restaurant meals were not one of the highest-priority features for the project. The original API also did not support the required data for logging pre-made meals or popular restaurant meals, so implementing this feature would not have been realistic within the project scope. The focus was aimed towards logging freshly made meals and individual food items. This was more suitable for the application because these foods are more likely to need tracking support, while packaged meals often already display nutritional information on their labels. The updated user story therefore better matched the available API data and the main food logging features planned for the system.
 
 
+---
+
+
+## 7. Prep time
+
+### Original User Story
+
+> As a busy parent cooking for a family,
+I want simple, quick recipes with prep time shown,
+So that I can cook healthy meals without spending too much time.
+
+### Updated User Story
+
+> As a busy parent cooking for a family,
+I want to find recipes based on ingredients i have,
+so that I can find recipe where I know I have the right ingredients to cook the recipe.
+
+### Justification
+This user story was updated because the original version focused on recipe preparation time, but this was less aligned with the main recipe functionality planned for the application. The updated version focuses on searching for recipes based on ingredients the user already has, which would make the feature more practical and useful for everyday meal planning. For a busy parent, knowing what they can cook with ingredients already available at home would save time and reduce the need to search through unsuitable recipes. This would also help users avoid choosing recipes that require ingredients they do not have. The updated user story therefore better matches the recipe search feature and supports a clearer, more achievable user need.
+
+---
