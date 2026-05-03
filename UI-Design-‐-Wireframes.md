@@ -192,6 +192,7 @@ In this iteration, we added a Profile button to the navigation bar. This update 
 
 
 ### Iteration 4
+<img width="466" height="268" alt="V4" src="https://github.com/user-attachments/assets/165c9b5f-dda4-4735-a23a-5af4e2b233fe" />
 
 ### Annotations
----
+This was our final iteration of the dashboard page. We slightly changed the orientation of the layout by placing today’s progress bars on the left, while moving the diet trends and guidance sections to the right. This was done because today’s progress is the most immediate and important information for the user, so it should be one of the first things they see when opening the dashboard. The diet trends and guidance sections are still important, but they provide more general information rather than immediate daily progress. Placing them on the right helped create a clearer visual hierarchy, where the most relevant daily information is prioritised before, then followed by supporting information like monthly trends and personalised guidance. From our UX testing, we also added a logout button to the navigation bar. This was then updated across the application to keep the navigation consistent on every page. This improved usability because users could clearly see how to exit their account from anywhere in the system. 
