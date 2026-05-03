@@ -108,8 +108,13 @@ This was the same as the user sign up page just displaying a different message.
 <img width="430" height="316" alt="quiz" src="https://github.com/user-attachments/assets/0d1222cc-57ee-4e7a-9312-37d6edfa7621" />
 
 ### Annotations
-This was the only iteration of the user quiz page. The design used large input boxes for each required field, making the form easier to read and complete. Each input was clearly labelled so the user could understand what information was needed without confusion. A clear Continue button was placed at the bottom of the page to guide the user to the next step after completing the form. Overall, the UI focused on simplicity, readability, and making the quiz easy to follow. 
+This was the first iteration of the user quiz page. The design used large input boxes for each required field, making the form easier to read and complete. Each input was clearly labelled so the user could understand what information was needed without confusion. A clear Continue button was placed at the bottom of the page to guide the user to the next step after completing the form. Overall, the UI focused on simplicity, readability, and making the quiz easy to follow. 
 
+### Iteration 2
+<img width="426" height="335" alt="quiz2" src="https://github.com/user-attachments/assets/16c8e86b-1fab-4d12-8c29-2dbe45297a1c" />
+
+### Annotations
+This is the final iteration. In this we added a check box for the user to agree to let them know there data will be shared in line with UK GDPR: Being transparent about how data is used and getting consent to share the data.
 
 ## professional profile added on signup 
 
