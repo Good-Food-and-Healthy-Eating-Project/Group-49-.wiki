@@ -93,3 +93,25 @@ So that I can detect how progress is going based if they are hitting there goals
 ### Justification
 This user story was updated because the original version was too broad and focused on detecting nutritional deficiencies, which would require more detailed nutrient tracking than the application was planned to include. Since the system mainly focuses on calories and macros, it would be more realistic to base progress tracking on whether clients are meeting their goals. A monthly summary would be more suitable because diet and progress changes are usually tracked over a longer period of time, rather than from a single day or week. This would allow the dietician to see clearer patterns in the client’s eating behaviour and understand whether they are consistently hitting their targets. This updated story also better matches the features developed in the application so far, as it focuses on goal progress and eating patterns instead of detailed clinical nutrient analysis.
 
+---
+
+
+
+## 6. Pre packaged foods
+
+### Original User Story
+
+> As a student who often buys ready-made packaged meals,
+I want to quickly enter branded or pre-packaged foods into my diary,
+So that I can accurately track my intake without manually estimating values.
+
+### Updated User Story
+
+> As a student who tracks their meals,
+I want to manually add freshly made meals and individual food items into my diary,
+So that I can record my intake using clear nutritional values.
+
+### Justification
+This user story was updated because branded packaged meals and restaurant meals were not one of the highest-priority features for the project. The original API also did not support the required data for logging pre-made meals or popular restaurant meals, so implementing this feature would not have been realistic within the project scope. The focus was aimed towards logging freshly made meals and individual food items. This was more suitable for the application because these foods are more likely to need tracking support, while packaged meals often already display nutritional information on their labels. The updated user story therefore better matched the available API data and the main food logging features planned for the system.
+
+
