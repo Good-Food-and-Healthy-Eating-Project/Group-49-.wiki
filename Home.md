@@ -25,7 +25,7 @@ This system supports:
 
 
 ### Design
-- [Wireframes & UI Design](UI-Design---Wireframes)
+- [Wireframes & UI Design](UI-Design-Wireframes)
 - [Database Diagram](Database-Diagram)
 - [Class Diagram](Class-Diagram)
 
