@@ -100,3 +100,57 @@ Tasks were distributed well, and fewer people were blocked because tasks were pl
 
 **Collaboration:** 7.5/10  
 The team worked together well, but coding style and formatting consistency still needed improvement.
+
+
+---
+
+
+
+# Sprint 3 Retrospective
+
+**Sprint:** 3  
+**Date:** 16/04/2026  
+**Facilitator:**  
+**Attendees:** Everyone  
+
+---
+
+## Sprint Overview
+
+During Sprint 3, the team focused on developing the professional side of the application. This included professional authentication, professional sign-up and login, the Select Professional page, the messaging system, diet trends on the dashboard, and testing newly implemented features.
+
+---
+
+## What Went Well and Should Continue
+
+The team continued to communicate well through Teams and regular meetings throughout the week. This helped everyone stay updated on progress and made it easier to identify when support was needed. Tasks were again planned so that team members could work independently without having to wait for others to finish first. This helped reduce bottlenecks and allowed development to continue across different features at the same time. The team also improved code quality habits by starting to use ktlint and detekt checks more consistently. One team member was assigned to fix ktlint issues in parts of the current codespace that had not yet been cleaned up. This helped improve formatting and consistency across the project. We should continue planning tasks realistically, communicating regularly, and using ktlint and detekt checks before pushing or merging code.
+
+---
+
+## 3. What Did Not Go Well / Key Issues
+
+The main issue in this sprint was that the features were more complex than expected, so not everything was completed within the planned sprint timeframe. This slightly broke the weekly sprint goal structure because the team had been too ambitious with the amount of work planned. However, the team recognised that these were harder features and that two weeks was still a fair amount of time to complete them properly. There were also some file organisation issues, such as accidentally having two routing folders, which made the project structure less clean. These organisation problems were identified and cleaned up in the next sprint.
+
+---
+
+## 4. Actions for Next Sprint
+
+- Continue development on any unfinished Sprint 3 features.
+- Be more realistic when planning complex features.
+- Improve file organisation and remove duplicate folders.
+- Continue using ktlint and detekt before pushing code.
+- Keep assigning tasks that can be worked on independently.
+- Continue regular Teams and in-person progress meetings.
+
+---
+
+## 5. Team Process Reflection
+
+**Communication:** 7/10  
+The team still communicated through Teams and meetings, but communication could have been slightly better due to the complexity of the sprint.
+
+**Work Distribution:** 9/10  
+Tasks were distributed well, and team members were able to work independently without waiting on others.
+
+**Collaboration:** 7.5/10  
+The team collaborated well overall, but file organisation and planning could have been improved.
