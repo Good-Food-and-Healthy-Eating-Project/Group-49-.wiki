@@ -131,10 +131,11 @@ As a person trying to lose weight,
 I want to view my weight and calorie history over time,  
 So that I can see whether my efforts are working.
 
-## Goal-Based Setup (Added - Sprint2)
+## Goal-Based Setup (Added Sprint2)
 As a person trying to lose weight,  
 I want to set my goal during signup,  
-So that I can receive more relevant calorie guidance and track progress effectively.
+so that I can receive more relevant calorie guidance and track progress effectively.
+
 ---
 
 # Persona 6 – Dietician
