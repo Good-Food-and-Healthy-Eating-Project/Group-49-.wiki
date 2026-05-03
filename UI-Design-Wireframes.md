@@ -156,6 +156,12 @@ This was the first iteration of the page and used the standard navigation bar to
 ### Annotations
 In this iteration, we addressed the issue found during UX testing by adding clearer feedback after a professional was selected. The page now shows which professional the user has chosen and displays a success message, making it clear that the selection has worked. We also added an Unselect button so users can unlink from their current professional if needed. This improved the UI because users were no longer locked into one choice and could easily change their selection without confusion. 
 
+### Iteration 3
+<img width="182" height="110" alt="V3" src="https://github.com/user-attachments/assets/736c53ac-6f04-4570-b7f9-03c2837195e5" />
+
+### Annotations
+In this close up , we changed cards for selecting a professional. In this we added a check box for the user to agree to let them know there data will be shared in line with UK GDPR: Being transparent about how data is used and getting consent to share the data.
+
 
 ---
 
