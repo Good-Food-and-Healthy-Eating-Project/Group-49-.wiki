@@ -204,3 +204,54 @@ Work was distributed well, and tasks were planned so that team members could con
 
 **Collaboration:** 7/10  
 The team still collaborated where possible, but the break made it harder to maintain the same level of teamwork as previous sprints.
+
+
+---
+
+
+# Sprint 5 Retrospective
+
+**Sprint:** 5  
+**Date:** 06/05/2026  
+**Attendees:** Everyone  
+
+---
+
+## Sprint Overview
+
+During Sprint 5, the team focused on final improvements, testing, and polishing the application. The main tasks included adding profile editing for user information, testing new features, finalising front-end text, completing the client and professional quiz functionality, and fixing detekt issues on the recipes page.
+
+---
+
+## What Went Well and Should Continue
+
+Communication was very active during this sprint. After the issues identified in Sprint 4 around consistency during the Easter break, we held longer meetings to discuss what needed to be addressed. This helped us identify UI inconsistencies across the application, such as different button styles, especially on the food log page. We also began adding finishing touches around the application, including improving messages, mottos, and general front-end text. New features were tested more carefully, including edge cases. Some tests failed, which was useful because it helped the team find and fix problems before final submission. Overall, the stronger communication helped us make the application more consistent, polished, and reliable.
+
+---
+
+## What Did Not Go Well / Key Issues
+
+Because testing was happening throughout the sprint, new issues were found as the team worked. This meant extra tasks appeared during the sprint that had not been assigned at the start. As a result, some team members had to take on more work than originally planned. This made work distribution less balanced, even though the team still collaborated well to fix the issues.
+
+---
+
+## Final Actions
+
+- Finalise any remaining issues found during testing.
+- Finish improving UI consistency across the application.
+- Check that button styles, messages, and page layouts are consistent.
+- Make sure all new features handle edge cases properly.
+- Review the application as a full system before submission.
+
+---
+
+## 5. Team Process Reflection
+
+**Communication:** 10/10  
+Communication was very strong, with regular and longer meetings to discuss issues and final improvements.
+
+**Work Distribution:** 7/10  
+Work was assigned clearly at the start, but extra tasks appeared during testing, which made the workload less balanced.
+
+**Collaboration:** 9/10  
+The team collaborated well and worked together to fix issues, improve consistency, and prepare the application for final submission.
