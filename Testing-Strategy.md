@@ -40,3 +40,19 @@ Tested areas:
 
 Service testing covered the main business logic of the application, including weekly diary calculation, daily diary calculation, nutrition total aggregation, meal count calculation, date filtering, week filtering, and diet trend calorie comparison. The tests checked both normal cases and empty data cases, such as days or weeks with no food logs.
 
+## Security Testing
+A comprehensive testing strategy was implemented to validate the authentication system, session management, and role-based access control within the application. The tests were designed to cover both typical user behaviour and edge cases, ensuring the system behaves correctly under a variety of conditions.
+
+Authentication functionality was tested through both successful and unsuccessful login scenarios. Valid credentials were confirmed to create a session and redirect the user to the appropriate dashboard, while invalid credentials, including incorrect passwords, were handled gracefully by preventing access and re-rendering the login page. This ensured that only authorised users could access protected features.
+
+Session management was validated by confirming that authenticated users could access protected routes, and that logging out successfully cleared the session and prevented further access. This demonstrated that user state was maintained correctly across requests and securely terminated when required.
+
+Access control was further strengthened through role-based testing. Tests were implemented to verify that users with a professional role could not access client-specific routes, and that client users were similarly restricted from accessing professional features. Additionally, tests confirmed that users with the correct role could successfully access their respective dashboards. This ensured that role-based access control was enforced consistently and prevented users from bypassing restrictions by manually entering URLs.
+
+Protected routes across the application were also tested to ensure that unauthenticated users were redirected to the login page. This confirmed that all restricted features were properly secured and not accessible without authentication.
+
+Finally, validation scenarios were included to test edge cases such as duplicate account registration and invalid input during sign-up. These tests ensured that the system handled user errors robustly and maintained data integrity.
+
+Overall, the testing approach combined integration testing of real application routes with validation of key edge cases, providing confidence in the correctness, security, and reliability of the system.
+
+
