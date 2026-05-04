@@ -73,11 +73,11 @@ So that I can eat healthily without exceeding my budget.
 
 ### Updated User Story
 
-> As a vegan, gluten-free student, i want to find meal suggestions  that match my dietary restrictions,
+> As a vegan,  i want to find meal suggestions  that match my dietary restrictions,
 So that I can eat healthily without exceeding my budget.
 
 ### Justification
-This user story was updated because the recipe API planned for the project did not include affordability or pricing data. Because this data was not available, the system would not be able to check whether a meal was affordable or within a student’s budget. For this reason, the user story was changed to focus on vegan and gluten-free meal suggestions instead. This would still support the user’s dietary restrictions and would be more realistic to implement within the recipe page using the data available from the API.
+This user story was updated because the recipe API planned for the project did not include affordability or pricing data. Because this data was not available, the system would not be able to check whether a meal was affordable or within a student’s budget. For this reason, the user story was changed to focus on vegan and gluten-free meal suggestions instead. This would still support the user’s dietary restrictions and would be more realistic to implement within the recipe page using the data available from the API. We also removed gluten free since our API didn't have a section for meals that were gluten free an decided to stick with just a vegan search option and tag on meals.
 
 ---
 
