@@ -97,6 +97,7 @@ If time allows, the system may expand to include:
 
 
 ### Development
+- Development Strategy
 - [Testing Strategy](Testing-Strategy)
 - [Technical Decisions](Technical-Decisions)
 
