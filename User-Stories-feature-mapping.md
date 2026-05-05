@@ -2,13 +2,18 @@
 
 ## Core Features (MVP)
 
+### 0. Accessibility & UI Enhancements
+Improves usability for specific user groups.
+
+**User Stories Covered:**
+- Accessible Interface (Elderly User) 
+
 ### 1. Food Logging System
 Supports users in recording daily food intake.
 
 **User Stories Covered:**
 - Daily Food Logging (Undergraduate Student)
 - Quick Logging (Competitive Athlete)
-- Branded Food Logging (Vegan Student)
 - Fast Food Search (Busy Parent)
 - Guided Logging (Elderly User)
 
@@ -19,7 +24,7 @@ Displays total calorie intake and basic nutritional breakdown.
 
 **User Stories Covered:**
 - Daily Calorie Total (Undergraduate Student)
-- Weekly Calorie Summary (Busy Parent)
+- Monthly Calorie Summary (Busy Parent)
 - Simple Daily Summary (Elderly User)
 
 ---
@@ -53,7 +58,6 @@ Displays user progress over time.
 
 **User Stories Covered:**
 - Weekly Trends (Competitive Athlete)
-- Weight & Calorie History (Undergraduate Student)
 
 ---
 
@@ -76,15 +80,6 @@ Provides meal ideas based on preferences and constraints.
 
 ---
 
-### 8. Micronutrient Tracking
-Tracks additional nutrients beyond macros.
-
-**User Stories Covered:**
-- Micronutrient Tracking (Competitive Athlete)
-- Key Nutrient Highlighting (Vegan User)
-
----
-
 ### 9. Professional Dashboard & Client Management
 Supports professionals in monitoring and advising clients.
 
@@ -98,8 +93,3 @@ Supports professionals in monitoring and advising clients.
 
 ---
 
-### 10. Accessibility & UI Enhancements
-Improves usability for specific user groups.
-
-**User Stories Covered:**
-- Accessible Interface (Elderly User)
