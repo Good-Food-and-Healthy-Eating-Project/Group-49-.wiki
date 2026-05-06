@@ -79,7 +79,7 @@ If time allows, the system may expand to include:
 ---
 - [User Stories](User-Stories)
 - [User Stories -> feature mapping](User-Stories-feature-mapping)
-- [User Stories -> updated](User-Stories-updated)
+- [User Stories -> updated](User-Stories-Updated)
 ---
 - [Job Stories](Job-Stories)
 - [Job Stories updated](Job-Stories-updated)
