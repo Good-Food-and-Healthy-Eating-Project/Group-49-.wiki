@@ -76,9 +76,14 @@ If time allows, the system may expand to include:
 
 ### Requirements & Findings criteria
 - [Personas](Personas)
+---
 - [User Stories](User-Stories)
-- [Job Stories](Job-Stories)
 - [User Stories -> feature mapping](User-Stories-feature-mapping)
+- [User Stories -> updated](User-Stories-updated)
+---
+- [Job Stories](Job-Stories)
+- [Job Stories updated](Job-Stories-updated)
+---
 - [Design Evolution / Iterative Development](Iterative-Development)
 - [Acceptance criteria](Acceptance-criteria)
 - [Requirements Evolution & Testing strategy](Requirements-Evolution)
