@@ -84,7 +84,6 @@ If time allows, the system may expand to include:
 - [Job Stories](Job-Stories)
 - [Job Stories updated](Job-Story-Changes-and-Prioritisation-for-Sprints)
 ---
-- [Design Evolution / Iterative Development](Iterative-Development)
 - [Acceptance criteria](Acceptance-criteria)
 - [Requirements Evolution & Testing strategy](Requirements-Evolution)
 
