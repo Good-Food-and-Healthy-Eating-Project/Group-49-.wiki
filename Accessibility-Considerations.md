@@ -204,6 +204,5 @@ The final system demonstrates:
 
 - Strong usability informed by user feedback  
 - Accessibility improvements based on validated testing  
-- Clear evidence of iterative development  
 
 This reflects an accessible-first, user-centred design approach aligned with software engineering best practices.
