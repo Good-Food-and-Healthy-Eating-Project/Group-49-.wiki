@@ -1,5 +1,4 @@
-# User Stories → Feature Mapping
-
+## This page shows how each user story informed the features we decided to build and implement in out system
 ## Core Features (MVP)
 
 ### 0. Accessibility & UI Enhancements
