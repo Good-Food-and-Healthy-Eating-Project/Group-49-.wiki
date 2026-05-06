@@ -80,10 +80,10 @@ If time allows, the system may expand to include:
 - [User Stories](User-Stories)
 - [User Stories -> feature mapping](User-Stories-feature-mapping)
 - [User Stories -> updated](User-Stories-Updated)
-
+### 
 - [Job Stories](Job-Stories)
 - [Job Stories updated](Job-Story-Changes-and-Prioritisation-for-Sprints)
-
+### 
 - [Acceptance criteria](Acceptance-criteria)
 
 ---
@@ -92,10 +92,12 @@ If time allows, the system may expand to include:
 
 - [Wireframes & UI Design](UI-Design-Wireframes)
 - [Accessibility considerations + WCAG testing](Accessibility-Changes)
-
+### 
 - [Database Diagram](Database-Diagram)
 - [UX Testing](UX-Testing)
+### 
 
+---
 
 ### Planning & Project Management
 - [Sprints + Sprint review/ feedback and changes](Sprint-Planning)
