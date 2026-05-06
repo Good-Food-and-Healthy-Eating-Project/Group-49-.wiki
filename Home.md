@@ -91,7 +91,7 @@ If time allows, the system may expand to include:
 - [Wireframes & UI Design](UI-Design-Wireframes)
 - [Accessibility considerations + WCAG testing](Accessibility-Changes)
 - [Database Diagram](Database-Diagram)
-- Add UX testing
+- [UX Testing](UX-Testing)
 
 ### Planning & Project Management
 - [Sprints + Sprint review/ feedback and changes](Sprint-Planning)
