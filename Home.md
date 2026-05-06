@@ -85,13 +85,16 @@ If time allows, the system may expand to include:
 - [Job Stories updated](Job-Story-Changes-and-Prioritisation-for-Sprints)
 ---
 - [Acceptance criteria](Acceptance-criteria)
-- [Requirements Evolution & Testing strategy](Requirements-Evolution)
+---
 
 ### UX and UI Design
+---
 - [Wireframes & UI Design](UI-Design-Wireframes)
 - [Accessibility considerations + WCAG testing](Accessibility-Changes)
+---
 - [Database Diagram](Database-Diagram)
 - [UX Testing](UX-Testing)
+---
 
 ### Planning & Project Management
 - [Sprints + Sprint review/ feedback and changes](Sprint-Planning)
