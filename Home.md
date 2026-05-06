@@ -91,7 +91,6 @@ If time allows, the system may expand to include:
 - [Wireframes & UI Design](UI-Design-Wireframes)
 - [Accessibility considerations + WCAG testing](Accessibility-Changes)
 - [Database Diagram](Database-Diagram)
-- [Class Diagram](Class-Diagram)
 - Add UX testing
 
 ### Planning & Project Management
