@@ -102,7 +102,7 @@ If time allows, the system may expand to include:
 ### Planning & Project Management
 - [Sprints + Sprint review/ feedback and changes](Sprint-Planning)
 - [Meeting Notes](Meeting-Notes)
-- [Retrospectives](Retrospectives)
+- [Retrospectives](Sprint-Retrospectives)
 
 
 ### Development
