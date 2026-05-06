@@ -101,7 +101,7 @@ If time allows, the system may expand to include:
 
 ### Planning & Project Management
 - [Sprints + Sprint review/ feedback and changes](Sprint-Planning)
-- [Sprint Planning Iteration](Sprint-Planning-Iterations)
+- [Sprint Planning Iteration](Sprint-Planning-iterations)
 ### 
 - [Meeting Notes](Meeting-Notes)
 - [Retrospectives](Sprint-Retrospectives)
