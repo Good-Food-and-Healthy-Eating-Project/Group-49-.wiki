@@ -146,9 +146,13 @@ I want to view and filter my clients’ food diaries in one place,
 So that I can quickly understand their current eating habits and identify areas for improvement without manual tracking.
 
 ## Nutrient Trend Summaries
-As a dietician,  
+As a dietician,
 I want summaries of clients’ nutrient intake and eating patterns over time,  
 So that I can detect nutritional deficiencies and unhealthy trends based on evidence.
+
+**Change**
+Initial version was very generic and broad
+As a dietician, I want summaries. I want to see an easy and quick-to-read summary of my client's eating patterns over time, whenever my client is staying on track or not, so that I can give appropriate feedback when necessary and easily unhealthy trends.
 
 ## Personalised Recommendations
 As a dietician,  
