@@ -77,4 +77,3 @@
 ### UX testing after sprint
 [UX testing sprint 5](UX-testing-5)
 
-## Extras
