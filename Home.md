@@ -82,7 +82,7 @@ If time allows, the system may expand to include:
 - [User Stories -> updated](User-Stories-Updated)
 ---
 - [Job Stories](Job-Stories)
-- [Job Stories updated](Job-Stories-Changes-and-Prioritisation-for-Stories)
+- [Job Stories updated](Job-Stories-Changes-and-Prioritisation-for-Sprints)
 ---
 - [Design Evolution / Iterative Development](Iterative-Development)
 - [Acceptance criteria](Acceptance-criteria)
