@@ -1,94 +1,222 @@
-## This page shows how each user story informed the features we decided to build and implement in out system
+## User Stories → Feature Mapping
+
+This page shows how user stories informed the features implemented in the system.
+
+The system was designed for:
+- subscribers (general users)
+- health professionals (dieticians / nutrition coaches)
+
+Features were prioritised based on:
+- core functionality required by the specification
+- frequency across personas
+- usability and simplicity
+
+---
+
 ## Core Features (MVP)
 
-### 0. Accessibility & UI Enhancements
-Improves usability for specific user groups.
+### 1. Authentication & Role-Based Access
+Supports login and signup for both users and professionals.
 
 **User Stories Covered:**
-- Accessible Interface (Elderly User) 
+- Optional Onboarding (Busy Parent)
+- Personalised Setup (Vegan Student)
+- Onboarding Personalisation (Athlete)
 
-### 1. Food Logging System
-Supports users in recording daily food intake.
+**Features:**
+- User login / signup
+- Professional login / signup
+- Role-based access
+
+---
+
+### 2. Food Logging System
+Allows users to search, add, and track meals.
 
 **User Stories Covered:**
-- Daily Food Logging (Undergraduate Student)
-- Quick Logging (Competitive Athlete)
+- Daily Food Logging (Student)
+- Quick Logging (Athlete)
 - Fast Food Search (Busy Parent)
 - Guided Logging (Elderly User)
 
+**Features:**
+- Search meals / ingredients
+- Add custom ingredients
+- Save meals
+- Add meals to diary
+
 ---
 
-### 2. Calorie Tracking & Daily Summary
-Displays total calorie intake and basic nutritional breakdown.
+### 3. Calorie Tracking & Daily Summary
+Displays daily calorie intake and progress.
 
 **User Stories Covered:**
-- Daily Calorie Total (Undergraduate Student)
-- Monthly Calorie Summary (Busy Parent)
+- Daily Calorie Total (Student)
 - Simple Daily Summary (Elderly User)
+
+**Features:**
+- Daily calorie goal
+- Progress tracking
+- Daily summary feedback
 
 ---
 
-### 3. Macro Breakdown (Basic Nutrition Feedback)
-Provides users with a breakdown of protein, carbohydrates, and fats.
+### 4. Macro Breakdown (Basic Nutrition Feedback)
+Provides macronutrient information.
 
 **User Stories Covered:**
 - Simple Macro Breakdown (Busy Parent)
-- Macro Comparison (Competitive Athlete)
+- Macro Comparison (Athlete)
+
+**Features:**
+- Protein / carbs / fat tracking
+- Daily macro values
+
+**Note:**
+- Macros are displayed but not fully compared to target ranges
 
 ---
 
-### 4. Goal Setting & Personalisation
-Allows users to define goals and receive tailored feedback.
+### 5. Trends & Progress Tracking
+Allows users to view progress over time.
 
 **User Stories Covered:**
-- Daily Goal Setting (Undergraduate Student)
-- Onboarding Personalisation (Competitive Athlete)
-- Personalised Setup (Vegan Student)
-- Optional Onboarding (Busy Parent)
-- Goal-Based Setup (Undergraduate Student)
-- Simple Setup Process (Elderly User)
+- Weekly Trends (Athlete)
+- Weight & Calorie History (Student – refined)
+
+**Features:**
+- Calendar tracking
+- 7-day trend graph
+- Daily status (on track / off track / missing log)
+
+---
+
+### 6. Goal Setting & Personalisation
+Customises targets based on user input.
+
+**User Stories Covered:**
+- Daily Goal Setting (Student – updated)
+- Goal-Based Setup (Student)
+- Simple Vegan Targets (refined)
+
+**Features:**
+- User input (age, weight, etc.)
+- Automatic calorie target calculation
+- Personalised goals
+
+---
+
+## Professional Features (Core System Requirement)
+
+### 7. Professional Dashboard & Client Management
+Allows professionals to manage and monitor clients.
+
+**User Stories Covered:**
+- Client Dashboard Overview (Nutrition Coach)
+- Weekly Client Summary (Nutrition Coach)
+- Filter Client Diaries (Dietician – refined)
+
+**Features:**
+- View all clients
+- Access summary-level data
+- Quick client navigation
+
+---
+
+### 8. Client Detail View
+Provides insight into individual client progress.
+
+**User Stories Covered:**
+- Nutrient Trend Summaries (Dietician – refined)
+
+**Features:**
+- Calendar tracking
+- Trend graph
+- Daily performance indicators
+
+---
+
+### 9. Missing Log Indicator
+Highlights when clients have not logged meals.
+
+**User Stories Covered:**
+- Missing Log Indicator (Nutrition Coach)
+
+**Features:**
+- “Missing log” labels
+- Visual alerts on dashboard
+
+---
+
+### 10. Messaging System
+Supports communication between professionals and clients.
+
+**User Stories Covered:**
+- Personalised Recommendations (Dietician – refined)
+
+**Features:**
+- View conversations
+- Send advice to clients
+
+**Why:**
+- Enables personalised recommendations without requiring direct access to detailed food logs
 
 ---
 
 ## Secondary Features (Should Have)
 
-### 5. Trends & Historical Data
-Displays user progress over time.
+### 11. Food Diary (Weekly View)
+Displays historical food and nutrition data.
 
 **User Stories Covered:**
-- Weekly Trends (Competitive Athlete)
+- Weekly Calorie Summary (Busy Parent)
+- Nutrient Trend Summaries (Dietician)
+
+**Features:**
+- Weekly breakdown
+- Daily summaries
 
 ---
 
-### 6. Saved Meals / Reusable Entries
-Allows users to reuse previously logged meals.
+### 12. Saved Meals
+Allows users to reuse meals.
 
 **User Stories Covered:**
 - Saved Meals (Busy Parent)
+- Branded Food Logging (refined)
+
+**Features:**
+- Save custom meals
+- Reuse meals quickly
 
 ---
 
-## Advanced / Extended Features (Could Have)
+## Extended Features (Could Have)
 
-### 7. Recipe & Meal Suggestions System
-Provides meal ideas based on preferences and constraints.
+### 13. Recipe & Meal Suggestions
+Provides recipe search and meal ideas.
 
 **User Stories Covered:**
-- Dietary Meal Suggestions (Vegan Student)
-- Quick Recipes (Busy Parent)
+- Dietary Meal Suggestions (Vegan Student – refined)
+- Quick Recipes (Busy Parent – refined)
+
+**Features:**
+- Recipe search
+- Ingredient-based search
+- Favourites
+
+**Note:**
+- Limited by API (no pricing / full dietary filtering)
 
 ---
 
-### 9. Professional Dashboard & Client Management
-Supports professionals in monitoring and advising clients.
+### 14. Micronutrient Tracking
+(Not implemented – lower priority)
 
 **User Stories Covered:**
-- Weekly Client Summary (Nutrition Coach)
-- Client Dashboard Overview (Nutrition Coach)
-- Missing Log Indicator (Nutrition Coach)
-- Filter Client Diaries (Dietician)
-- Nutrient Trend Summaries (Dietician)
-- Personalised Recommendations (Dietician)
+- Micronutrient Tracking (Athlete)
+- Key Nutrient Highlighting (Vegan User)
 
----
-
+**Reason:**
+- Required more detailed nutritional data
+- Not supported consistently by API
