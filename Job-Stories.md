@@ -1,168 +1,176 @@
-# Persona 1 – Competitive Athlete
+Job stories were used alongside user stories to understand user context and refine user stories throughout development.
 
-## Macro Comparison  
-**When** I review my daily nutrition after training,  
-**I want to** instantly compare my consumed macros against my targets,  
-**So I can** quickly see whether I am under or over my planned intake.
+---
 
-## Quick Logging  
-**When** I am logging meals during a busy training schedule,  
-**I want to** quickly log frequently eaten meals,  
-**So I can** track my nutrition without interrupting my routine.
+### 1. Quick Logging (Competitive Athlete)
 
-## Micronutrient Tracking  
-**When** I analyse my diet for performance and recovery,  
-**I want to** track key micronutrients like iron and vitamin D,  
-**So I can** ensure I am meeting essential nutritional needs.
+Version 1:
+When I am logging my meals,
+I want to enter food,
+So I can track my nutrition.
 
-## Weekly Trends  
-**When** I review my progress at the end of the week,  
-**I want to** see trends in my nutrition data,  
-**So I can** adjust my intake based on training intensity.
+Version 2:
+When I am busy between training sessions,
+I want to quickly log frequently eaten meals,
+So that tracking does not interrupt my routine.
 
-## Onboarding Personalisation (Sprint 2)  
-**When** I sign up for the app,  
-**I want to** set my performance goals,  
-**So that** the system can tailor nutritional feedback to my needs.
+Why it changed:
+- Added real-world context (time pressure during training)
+- Highlighted need for speed and efficiency
 
-# Persona 2 – Professional Nutrition Coach
+Impact:
+- Led to implementation of fast food search and saved meals functionality
+- Influenced simplified food logging interface
 
-## Weekly Client Summary  
-**When** I check on my clients’ progress,  
-**I want to** see a weekly summary of their calorie and macronutrient intake,  
-**So I can** quickly assess whether they are following their plan.
+Linked User Story:
+→ Quick Logging (Competitive Athlete)
 
-## Client Dashboard Overview  
-**When** I start my workday,  
-**I want to** view all clients in one dashboard,  
-**So I can** prioritise who needs attention.
+---
 
-## Missing Log Indicator  
-**When** reviewing client data,  
-**I want to** see clear indicators of missing or incomplete logs,  
-**So I can** follow up and maintain accountability.
+### 2. Personalised Recommendations (Dietician)
 
-# Persona 3 – Vegan, Gluten-Free Student
+Version 1:
+When reviewing a client’s food logs,
+I want to generate recommendations based on their data,
+So that I can provide tailored advice.
 
-## Dietary Meal Suggestions  
-**When** I plan my meals for the week,  
-**I want to** find affordable options that match my dietary restrictions,  
-**So I can** eat healthily within my budget.
+Version 2:
+When communicating with a client,
+I want to send personalised recommendations through messaging,
+So that I can provide flexible and context-aware advice.
 
-## Simple Vegan Targets  
-**When** I set my nutrition goals,  
-**I want to** define simple daily targets suitable for a vegan diet,  
-**So I can** maintain my energy for sports.
+Why it changed:
+- Professionals do not have direct access to detailed food logs
+- Messaging was implemented instead of automated recommendations
 
-## Key Nutrient Highlighting  
-**When** I review my daily intake,  
-**I want to** see important nutrients like protein, iron, and B12 highlighted,  
-**So I can** ensure I am meeting essential requirements.
+Impact:
+- Led to implementation of the messaging system between professionals and clients
+- Enabled personalised advice without requiring direct data integration
 
-## Branded Food Logging  
-**When** I log ready-made or packaged food,  
-**I want to** quickly input branded food items,  
-**So I can** track my intake accurately without estimating.
+Linked User Story:
+→ Personalised Recommendations (Dietician)
 
-## Personalised Setup (Sprint 2)  
-**When** I create an account,  
-**I want to** provide basic personal information,  
-**So that** recommendations can be tailored to my dietary needs.
+---
 
-# Persona 4 – Busy Working Parent
+### 3. Nutrient Trend Summaries (Dietician)
 
-## Fast Food Search  
-**When** I log meals during a busy day,  
-**I want to** quickly search and add food,  
-**So I can** complete logging in under a minute.
+Version 1:
+When reviewing client data,
+I want detailed nutrient summaries,
+So that I can detect deficiencies.
 
-## Weekly Calorie Summary  
-**When** I check my progress,  
-**I want to** see a simple weekly calorie summary,  
-**So I can** understand if I am staying within my target.
+Version 2:
+When reviewing client progress,
+I want simple, easy-to-read summaries of eating patterns,
+So that I can quickly assess whether they are on track.
 
-## Saved Meals  
-**When** I eat the same meals regularly,  
-**I want to** save and reuse meals,  
-**So I can** avoid re-entering data.
+Why it changed:
+- Detailed nutrient analysis required more complex data
+- System supports high-level summaries instead
 
-## Simple Macro Breakdown  
-**When** I review my meals,  
-**I want to** see a clear breakdown of protein, carbs, and fats,  
-**So I can** understand if my diet is balanced.
+Impact:
+- Led to implementation of trend graphs and calendar-based tracking
+- Influenced summary-focused professional dashboard design
 
-## Quick Recipes  
-**When** I plan family meals,  
-**I want to** see simple recipes with prep times,  
-**So I can** cook healthy meals quickly.
+Linked User Story:
+→ Nutrient Trend Summaries (Dietician)
 
-## Optional Onboarding (Sprint 2)  
-**When** I first use the app,  
-**I want to** skip setup if needed,  
-**So I can** start using it immediately.
+---
 
-# Persona 5 – Undergraduate Student (Weight Loss)
+### 4. Filter Client Diaries → Client Access (Dietician)
 
-## Daily Food Logging  
-**When** I eat throughout the day,  
-**I want to** log my food intake,  
-**So I can** track my calorie consumption.
+Version 1:
+When managing multiple clients,
+I want to filter food diaries,
+So that I can analyse their eating habits.
 
-## Daily Calorie Total  
-**When** I review my daily intake,  
-**I want to** see my total calories,  
-**So I can** check if I am within my goal.
+Version 2:
+When managing multiple clients,
+I want to quickly access client summaries,
+So that I can efficiently review their progress.
 
-## Daily Goal Setting  
-**When** I start using the app,  
-**I want to** set a daily calorie goal,  
-**So I can** manage my intake consistently.
+Why it changed:
+- Viewing full diaries was inefficient and time-consuming
+- Summaries and quick access better support professional workflows
 
-## Weight & Calorie History  
-**When** I track my progress over time,  
-**I want to** view my weight and calorie history,  
-**So I can** see if my efforts are working.
+Impact:
+- Led to implementation of the professional dashboard overview
+- Enabled quick client selection and summary-based monitoring
 
-## Goal-Based Setup (Sprint 2)  
-**When** I sign up,  
-**I want to** define my weight loss goal,  
-**So that** I receive relevant guidance.
+Linked User Story:
+→ Filter Client Diaries (Dietician)
 
-# Persona 6 – Dietician
+---
 
-## Filter Client Diaries  
-**When** reviewing multiple clients,  
-**I want to** filter and view food diaries,  
-**So I can** quickly understand eating habits.
+### 5. Recipe Suggestions (Vegan Student)
 
-## Nutrient Trend Summaries  
-**When** analysing client data,  
-**I want to** see trends in nutrient intake,  
-**So I can** detect deficiencies or unhealthy patterns.
+Version 1:
+When planning meals,
+I want affordable vegan and gluten-free recipes,
+So that I can stay within budget.
 
-## Personalised Recommendations  
-**When** advising clients,  
-**I want to** send recommendations based on their logged data,  
-**So I can** provide relevant and actionable advice.
+Version 2:
+When searching for meals,
+I want vegan recipe suggestions,
+So that I can easily find suitable meals.
 
-# Persona 7 – Elderly User
+Why it changed:
+- API did not support pricing or gluten-free filtering reliably
+- Feature was simplified to match available data
 
-## Accessible Interface  
-**When** I use the system,  
-**I want to** see large text and clear buttons,  
-**So I can** navigate confidently.
+Impact:
+- Led to implementation of recipe search using available API filters
+- Limited filtering to supported dietary categories (e.g. vegan)
 
-## Guided Logging  
-**When** I log meals,  
-**I want to** follow a simple guided process with confirmation,  
-**So I feel** confident my data is saved correctly.
+Linked User Story:
+→ Dietary Meal Suggestions (Vegan Student)
 
-## Simple Daily Summary  
-**When** I check my daily intake,  
-**I want to** see a clear and simple summary,  
-**So I can** understand my eating habits easily.
+---
 
-## Simple Setup Process  
-**When** I first use the app,  
-**I want to** have a simple and optional setup,  
-**So I do not** feel overwhelmed.
+### 6. Nutrition Targets (Student / Vegan)
+
+Version 1:
+When setting up the app,
+I want to manually input my nutrition targets,
+So that I can track my intake.
+
+Version 2:
+When signing up,
+I want the system to calculate my nutrition targets,
+So that I can easily track my intake without manual setup.
+
+Why it changed:
+- Manual input increased complexity
+- Quiz-based automatic calculation improved usability
+
+Impact:
+- Led to implementation of onboarding quiz for goal calculation
+- Enabled automatic calorie and macro target generation
+
+Linked User Story:
+→ Daily Goal Setting / Simple Vegan Targets
+
+---
+
+### 7. Saved Meals (Busy Parent)
+
+Version 1:
+When logging food,
+I want to enter branded or packaged meals,
+So that I can track my intake easily.
+
+Version 2:
+When logging meals,
+I want to save and reuse meals,
+So that I can log food quickly in the future.
+
+Why it changed:
+- API did not support reliable branded food data
+- Saving meals was a more practical solution
+
+Impact:
+- Led to implementation of saved meals and reusable entries
+- Improved efficiency of repeated food logging
+
+Linked User Story:
+→ Saved Meals (Busy Parent)
