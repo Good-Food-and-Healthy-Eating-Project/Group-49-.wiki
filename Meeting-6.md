@@ -54,7 +54,9 @@ Task Allocation
 ## Decisions Made
 
 | Issue | Decision | Rationale |
-| ktlint | Everyone should run ktlint and dtekt checks before pushing and pass them |
+|------|--------|----------|
+ ktlint | Everyone should run ktlint and dtekt checks before pushing and pass them |
+| Testing | Each developer will test their own code | To improve quality and reduce bugs before merging |
 | Sprint 2 | Focus on core MVP features | Navigation, dashboard, food tracking, and diary were key user story priorities |
 | Task split | Split Sprint 2 work into smaller tasks | To allow team members to work in parallel more efficiently |
 | Sprint 1 issues | Fix issues found during testing alongside Sprint 2 work | To improve existing functionality while continuing development |
