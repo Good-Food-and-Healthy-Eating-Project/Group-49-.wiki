@@ -1,230 +1,164 @@
-## Overview
+## Sprint Planning
 
-The project was developed iteratively across multiple sprints, with each sprint focusing on a carefully prioritised subset of user and job stories.
+This page outlines the development of the system across multiple sprints.
 
-Initial user stories were intentionally broad and covered a wide range of functionality across multiple personas. Rather than attempting to implement everything at once, the team prioritised features based on:
+Features were implemented iteratively based on:
+- prioritised user stories
+- supporting job stories
+- system requirements from the specification
 
-- core system functionality  
-- user value  
-- implementation complexity  
-- alignment with the project specification  
-
-This resulted in a staged development process, where the system evolved from a basic food tracking tool into a more advanced platform supporting both individual users and professionals.
-
----
-
-# Sprint 1 – Core System (Minimum Viable Product)
-
-## Implemented Features
-- User login and sign up  
-- Basic recipe viewing  
-
-## User Stories Addressed
-- Fast Food Search (Busy Parent)  
-- Quick Recipes (basic viewing only)  
-
-## Job Stories Addressed
-- When I eat throughout the day, I want to log my food so I can track my intake  
-- When I am busy, I want to quickly add food so logging does not interrupt my routine  
-
-## Prioritisation
-
-These features were prioritised as **highest priority** as they represent the fundamental purpose of the system:
-- enabling users to record food intake and view recorded food as well as an authentication system
-
-Without these capabilities, the system would not satisfy even the most basic user needs.
-
-## Justification
-
-The decision to focus on core functionality ensured that a working system was available early, reducing risk and allowing future features to build on a stable foundation.
-
-Recipe functionality was included only in a basic form, as it supported user engagement but was not essential to the primary goal of food tracking.
-
-More advanced features such as personalisation, macro tracking, and professional interaction were deliberately deferred to avoid unnecessary complexity at this stage.
+See detailed reasoning and prioritisation:
+→ [[Sprint-Planning-iterations]]
 
 ---
 
-# Sprint 2 – Personalisation & Improved Tracking
+## Sprint 1 – Core System (MVP Foundation)
 
-## Implemented Features
-- food logging and food diary  
-- Ability to add existing recipes  
-- Optional onboarding quiz for goal setting to calculate recommended food intake according to nutritional guidelines
+### Aims
+- Establish a working system with basic functionality
+- Allow users to sign up, log in, and access core pages
 
-## User Stories Addressed
-- Daily Goal Setting (Weight Loss Persona)  
-- Goal-Based Setup (Weight Loss Persona)  
-- Personalised Setup (Vegan Student)  
-- Daily Food Logging (refined)  
+### Details
+- Database setup → [[User Stories feature mapping]]
+- User authentication (login/signup) → [[User Stories feature mapping]]
+- Basic recipes page → [[User Stories feature mapping]]
+- Initial client dashboard (navigation) → [[User Stories feature mapping]]
 
-## Job Stories Addressed
-- When I sign up, I want to set my goals so that the system can tailor feedback  
-- When I log food, I want to view it in more detail so I can understand my habits  
+### User Stories Addressed
+- Fast Food Search (Busy Parent – initial)
+- Quick Recipes (basic viewing)
 
-## Changes from Previous Sprint
-- Transition from simple logging → structured food diary  
-- Introduction of goal-based personalisation  
+### Job Stories Addressed
+- When I eat throughout the day, I want to log food so I can track my intake
+- When I am busy, I want to quickly access food-related features
 
-## Prioritisation
-
-These features were prioritised as **high priority (second phase)** because:
-- basic logging alone provides limited value  
-- users require context and goals to interpret their data  
-- personalisation improves engagement across multiple personas  
-
-## Justification
-
-After Sprint 1, it became clear that while users could record food, the system did not yet provide meaningful insight.
-
-The introduction of:
-- a structured diary  
-- goal-based onboarding  
-
-allowed the system to evolve from **passive data collection → meaningful tracking**.
-
-Personalisation was prioritised over more advanced features (e.g. micronutrient tracking) because it:
-- benefits all users  
-- is less complex to implement  
-- directly improves usability and relevance  
+### Why this sprint
+- Focused on core system functionality required for all users
+- Provided a foundation for all future features
 
 ---
 
-# Sprint 3 – Advanced Tracking & Professional Integration
+## Sprint 2 – Food Tracking & Personalisation
 
-## Implemented Features
-- Calendar view in client dashboard  
-- Detailed food diary (view individual entries)  
-- Macronutrient tracking  
-- Clients can select professionals  
-- Professional login and sign up  
-- Professionals can view linked clients  
+### Aims
+- Introduce structured food tracking
+- Add personalisation and goal setting
 
-## User Stories Addressed
-- Weekly Trends (Athlete Persona)  
-- Simple Macro Breakdown (Busy Parent)  
-- Client Dashboard Overview (Professional)  
-- Filter Client Diaries (Dietician)  
+### Details
+- Food logging system → [[User Stories feature mapping]]
+- Food diary page → [[User Stories feature mapping]]
+- Landing page → [[User Stories feature mapping]]
+- Recipe functionality (continued) → [[User Stories feature mapping]]
+- Onboarding quiz (goal setting & personalisation) → [[User Stories feature mapping]]
 
-## Job Stories Addressed
-- When I review my nutrition, I want to see trends so I can adjust my behaviour  
-- When I manage clients, I want to see their data in one place so I can prioritise support  
+### User Stories Addressed
+- Daily Food Logging (Student)
+- Daily Goal Setting (Updated)
+- Goal-Based Setup
+- Personalised Setup (Vegan Student)
 
-## Changes from Previous Sprint
-- Introduction of macronutrient tracking  
-- Expansion from single-user system → multi-user system  
-- Increased data visibility (calendar + detailed entries)  
+### Job Stories Addressed
+- When I log food, I want to view it in more detail so I can understand my habits
+- When I sign up, I want the system to personalise my experience
 
-## Prioritisation
-
-These features were prioritised as **medium to high priority** because:
-- they significantly increase the value of existing data  
-- they introduce support for professional users  
-- they align directly with the system specification  
-
-## Justification
-
-This sprint represents a major shift in system scope.
-
-The system evolved from:
-→ a personal tracking tool  
-→ a platform supporting interaction between clients and professionals  
-
-Macronutrient tracking was prioritised because:
-- it provides meaningful insight into nutrition  
-- it supports multiple personas (athletes, weight loss users, professionals)  
-- it is simpler and more impactful than micronutrient tracking  
-
-The introduction of professional features was essential to meet the system’s intended purpose of supporting both general users and health professionals.
+### Why this sprint
+- Moved the system from basic functionality to meaningful tracking
+- Introduced personalisation to improve usability and relevance
 
 ---
 
-# Sprint 5 – Feedback, Communication & System Maturity
+## Sprint 3 – Advanced Tracking & Professional Integration
 
-## Implemented Features
-- Professionals can view detailed client progress  
-- “On track” indicators  
-- Shared calendar view  
-- Messaging between professionals and clients  
-- Nutritional comparison based on macro calculations  
-- Meal creation  
-- Profile page updates  
-- Ability for clients to unlink from professionals  
+### Aims
+- Expand tracking features
+- Introduce professional functionality
 
-## User Stories Addressed
-- Missing Log Indicator (Professional)  
-- Nutrient Trend Summaries (Dietician)  
-- Personalised Recommendations (Dietician)  
+### Details
+- Macronutrient tracking → [[User Stories feature mapping]]
+- Trend visualisation (weekly trends, graphs) → [[User Stories feature mapping]]
+- Professional authentication → [[User Stories feature mapping]]
+- Client selection and linking → [[User Stories feature mapping]]
+- Professional dashboard (initial) → [[User Stories feature mapping]]
 
-## Job Stories Addressed
-- When reviewing clients, I want clear indicators so I can quickly identify issues  
-- When supporting clients, I want to communicate directly so I can provide guidance  
+### User Stories Addressed
+- Weekly Trends (Athlete)
+- Simple Macro Breakdown
+- Client Dashboard Overview
+- Filter Client Diaries (refined)
 
-## Changes from Previous Sprint
-- Introduction of feedback systems (on-track indicators, comparisons)  
-- Addition of communication features  
-- Increased user control over relationships and data  
+### Job Stories Addressed
+- When I review my nutrition, I want to see trends so I can adjust behaviour
+- When I manage clients, I want to see their data in one place
 
-## Prioritisation
-
-These features were prioritised as **medium priority enhancements** because:
-- core system functionality was already complete  
-- focus shifted to improving usability and interaction  
-- communication significantly increases the practical value of the system  
-
-## Justification
-
-This sprint focused on transforming the system into a **support and guidance tool**, rather than just a tracking application.
-
-The addition of:
-- messaging  
-- progress indicators  
-- comparisons  
-
-enabled professionals to provide actionable feedback, making the system more aligned with real-world use.
-
-These features were implemented later to avoid introducing complexity before the core system was stable.
+### Why this sprint
+- Increased system value by adding insights (macros + trends)
+- Expanded system scope to support professionals
 
 ---
 
-# Final Sprint – Planned Improvements
+## Sprint 4 – Usability & Feature Expansion
 
-## Planned Features
-- First name and last name in onboarding  
-- Logout functionality  
-- Professionals setting client goals  
-- Confirmation messages after actions  
-- Recipe of the week  
-- Notifications for missing food entries  
+### Aims
+- Improve usability and efficiency
+- Extend core features
 
-## User Stories Addressed
-- Improved onboarding experience  
-- Better communication and feedback  
-- Enhanced usability  
+### Details
+- Professional dashboard improvements → [[User Stories feature mapping]]
+- Messaging system (initial implementation) → [[User Stories feature mapping]]
+- Saved meals feature → [[User Stories feature mapping]]
+- Recipe reviews → [[User Stories feature mapping]]
+- Landing page UI improvements → [[User Stories feature mapping]]
 
-## Prioritisation
+### User Stories Addressed
+- Saved Meals (Busy Parent)
+- Personalised Recommendations (refined – messaging-based)
+- Quick Recipes (refined)
 
-These features were considered **lower priority refinements** because:
-- they do not affect core functionality  
-- they improve polish rather than system capability  
+### Job Stories Addressed
+- When I log meals regularly, I want to reuse meals to save time
+- When supporting clients, I want to communicate directly
 
-## Justification
-
-These features were deferred as they focus on:
-- improving user experience  
-- increasing clarity and feedback  
-- refining the system rather than extending its core functionality  
-
-This reflects realistic prioritisation, where essential functionality is delivered before optimisation and polish.
+### Why this sprint
+- Focused on improving usability and efficiency
+- Introduced communication between users and professionals
 
 ---
 
-# Key Development Insight
+## Sprint 5 – System Maturity & Refinement
+
+### Aims
+- Finalise core features
+- Improve usability and polish the system
+
+### Details
+- Client quiz (goal calculation) → [[User Stories feature mapping]]
+- Professional information input → [[User Stories feature mapping]]
+- Profile page → [[User Stories feature mapping]]
+- Front-end refinements → [[User Stories feature mapping]]
+- Messaging system (completed) → [[User Stories feature mapping]]
+- Trend improvements and progress indicators → [[User Stories feature mapping]]
+
+### User Stories Addressed
+- Nutrient Trend Summaries (refined)
+- Personalised Recommendations (final implementation)
+- Goal-Based Setup (completed)
+
+### Job Stories Addressed
+- When reviewing progress, I want clear summaries so I can give feedback
+- When interacting with clients, I want flexible communication
+
+### Why this sprint
+- Finalised system functionality and ensured all core features were complete
+- Improved clarity, usability, and overall user experience
+
+---
+
+## Summary of Development Approach
 
 The system evolved through:
-
-- prioritising core functionality first  
-- gradually increasing complexity  
-- expanding to support multiple user groups  
-- refining usability and feedback mechanisms  
+- prioritising core functionality first
+- gradually increasing complexity
+- refining features based on user and job story updates
+- expanding to support both users and professionals
 
 This iterative approach ensured that each sprint delivered meaningful improvements while maintaining a stable and functional system.
