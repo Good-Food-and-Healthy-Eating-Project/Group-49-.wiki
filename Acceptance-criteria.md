@@ -186,10 +186,14 @@ Given onboarding is skipped, when proceeding, then access must still be granted
 ### Daily Food Logging
 Given the user logs food, when saved, then it must be stored  
 
+Given invalid or incomplete food data is entered, when submitted, then the system must prevent submission and display an error
+
 ---
 
 ### Daily Calorie Total
 Given the user logs meals, when viewed, then total calories must be displayed  
+
+Given a calorie target exists, when daily intake is displayed, then it must be compared against the target
 
 ---
 
@@ -232,6 +236,8 @@ Given trends are shown, when viewed, then they must support quick assessment
 
 ### Personalised Recommendations (Updated)
 Given a dietician sends a message, when submitted, then it must be delivered to the client  
+
+Given messages exist, when accessed, then both users must be able to view conversation history
 
 Given messages exist, when viewed, then they must appear in a conversation  
 
