@@ -45,7 +45,7 @@ See detailed reasoning and prioritisation:
 - Add personalisation and goal setting
 
 ### Details
-- Food logging system → [[User Stories feature mapping]]
+- Food logging system → [[User-Stories-feature-mapping]]
 - Food diary page → [[User Stories feature mapping]]
 - Landing page → [[User Stories feature mapping]]
 - Recipe functionality (continued) → [[User Stories feature mapping]]
