@@ -50,7 +50,7 @@
 - Fareedah: WCAG fixes and bug fixes from testing linked to dashboards and authentication  
 - Henry: Fix one Detekt issue with the recipes page  
 - Lewis: Repository folder organisation  
-- Tianqi: Document his and Fareedah’s testing for the wiki  
+- Tianqi: Document his and Fareedah’s testing for the wiki + testing DB setup and diet trend features
 - Luca: Fix issues with the food log from testing and fix the profile page  
 
 ---
