@@ -7,6 +7,9 @@ Features were implemented iteratively based on:
 - supporting job stories
 - system requirements from the specification
 
+See corresponding User Stories in more detail:
+→[[User-Stories‐feature-mapping]]
+
 See detailed reasoning and prioritisation:
 → [[Sprint-Planning]]
 
@@ -19,10 +22,10 @@ See detailed reasoning and prioritisation:
 - Allow users to sign up, log in, and access core pages
 
 ### Details
-- Database setup → [[User-Stories-feature-mapping]]
-- User authentication (login/signup) → [[User Stories feature mapping]]
-- Basic recipes page → [[User Stories feature mapping]]
-- Initial client dashboard (navigation) → [[User Stories feature mapping]]
+- Database setup
+- User authentication (login/signup)
+- Basic recipes page
+- Initial client dashboard (navigation)
 
 ### User Stories Addressed
 - Fast Food Search (Busy Parent – initial)
@@ -45,11 +48,11 @@ See detailed reasoning and prioritisation:
 - Add personalisation and goal setting
 
 ### Details
-- Food logging system → [[User-Stories-feature-mapping]]
-- Food diary page → [[User Stories feature mapping]]
-- Landing page → [[User Stories feature mapping]]
-- Recipe functionality (continued) → [[User Stories feature mapping]]
-- Onboarding quiz (goal setting & personalisation) → [[User Stories feature mapping]]
+- Food logging system 
+- Food diary page 
+- Landing page 
+- Recipe functionality (continued) 
+- Onboarding quiz (goal setting & personalisation) 
 
 ### User Stories Addressed
 - Daily Food Logging (Student)
@@ -74,11 +77,11 @@ See detailed reasoning and prioritisation:
 - Introduce professional functionality
 
 ### Details
-- Macronutrient tracking → [[User Stories feature mapping]]
-- Trend visualisation (weekly trends, graphs) → [[User Stories feature mapping]]
-- Professional authentication → [[User Stories feature mapping]]
-- Client selection and linking → [[User Stories feature mapping]]
-- Professional dashboard (initial) → [[User Stories feature mapping]]
+- Macronutrient tracking 
+- Trend visualisation (weekly trends, graphs)
+- Professional authentication 
+- Client selection and linking
+- Professional dashboard (initial) 
 
 ### User Stories Addressed
 - Weekly Trends (Athlete)
@@ -103,11 +106,11 @@ See detailed reasoning and prioritisation:
 - Extend core features
 
 ### Details
-- Professional dashboard improvements → [[User Stories feature mapping]]
-- Messaging system (initial implementation) → [[User Stories feature mapping]]
-- Saved meals feature → [[User Stories feature mapping]]
-- Recipe reviews → [[User Stories feature mapping]]
-- Landing page UI improvements → [[User Stories feature mapping]]
+- Professional dashboard improvements
+- Messaging system (initial implementation) 
+- Saved meals feature
+- Recipe reviews
+- Landing page UI improvements
 
 ### User Stories Addressed
 - Saved Meals (Busy Parent)
@@ -131,13 +134,12 @@ See detailed reasoning and prioritisation:
 - Improve usability and polish the system
 
 ### Details
-- Client quiz (goal calculation) → [[User Stories feature mapping]]
-- Professional information input → [[User Stories feature mapping]]
-- Profile page → [[User Stories feature mapping]]
-- Front-end refinements → [[User Stories feature mapping]]
-- Messaging system (completed) → [[User Stories feature mapping]]
-- Trend improvements and progress indicators → [[User Stories feature mapping]]
-
+- Client quiz (goal calculation) 
+- Professional information input
+- Profile page
+- Front-end refinements
+- Messaging system (completed) 
+- Trend improvements and progress indicators
 ### User Stories Addressed
 - Nutrient Trend Summaries (refined)
 - Personalised Recommendations (final implementation)
