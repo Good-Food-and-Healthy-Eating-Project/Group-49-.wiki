@@ -1,175 +1,262 @@
-# Acceptance Criteria - System features
+## Acceptance Criteria
 
-These criteria relate to core system functionality that supports multiple user stories and ensures correct operation of the application.
----
+Acceptance criteria define when system features and user stories are considered complete and functioning correctly.
 
-## Database Implementation
-
-- Given the application is running, when the database is initialised, then all required tables (e.g. Users, Clients, FoodLogs) must be created successfully  
-
-- Given a user signs up, when their details are submitted, then the system must store their data in the Users table  
-
-- Given user preferences are provided, when saved, then they must be stored in the Clients table  
-
-- Given food is logged, when submitted, then entries must be stored in the FoodLogs table with correct relationships  
-
-- Given invalid data is provided, when insertion is attempted, then the system must prevent invalid entries and not crash  
+Acceptance criteria were updated alongside user stories to reflect changes in system design, implementation, and prioritisation.
 
 ---
 
-## External API Integration (Food Data)
+## Acceptance Criteria - System Features
 
-- Given the user searches for a food item, when the query is submitted, then the system must retrieve matching results from the API  
+### Database Implementation
 
-- Given API data is returned, when displayed, then nutritional values must be correctly parsed and shown  
+Given the application is running, when the database is initialised, then all required tables must be created successfully  
 
-- Given the API is unavailable, when a request is made, then the system must handle the error gracefully  
+Given a user signs up, when their details are submitted, then the system must store their data correctly  
 
-- Given a food item is selected, when added, then the system must use the API data to populate nutritional fields  
+Given user preferences are provided, when saved, then they must be stored and retrievable  
+
+Given food is logged, when submitted, then entries must be stored with correct relationships  
+
+Given invalid data is provided, when insertion is attempted, then the system must prevent invalid entries  
 
 ---
 
-# Acceptance Criteria - Features based on User Stories
+### External API Integration (Food Data)
 
-These acceptance criteria define when each user story is considered complete and directly correspond to the user stories defined for each persona.
+Given the user searches for a food item, when the query is submitted, then matching results must be retrieved  
+
+Given API data is returned, when displayed, then nutritional values must be correctly parsed  
+
+Given the API is unavailable, when a request is made, then the system must handle the error gracefully  
+
+Given a food item is selected, when added, then nutritional data must populate automatically  
+
+---
+
+## Acceptance Criteria - Features based on User Stories
 
 ---
 
 ## Persona 1 – Competitive Athlete
 
 ### Macro Comparison
-- Given the user has a daily macro target, when they view their dashboard, then consumed macros must be displayed alongside target values  
-- Given the user logs food, when the entry is saved, then macro totals must update immediately  
+Given the user has a daily macro target, when they view their dashboard, then consumed macros must be displayed alongside target values  
+
+Given the user logs food, when the entry is saved, then macro totals must update  
+
+---
 
 ### Quick Logging
-- Given the user logs meals frequently, when they select a previously logged meal, then it must be re-added quickly without manual re-entry  
-- Given a meal is saved, when reused, then all associated nutritional data must populate automatically  
+Given the user logs meals frequently, when they select a saved meal, then it must be re-added quickly  
 
-### Micronutrient Tracking
-- Given the user views nutrient data, when the daily summary loads, then key micronutrients (e.g. iron, vitamin D) must be displayed clearly  
-- Given intake is below recommended levels, when displayed, then the system must indicate the deficiency  
+Given a saved meal is selected, when reused, then nutritional data must populate automatically  
+
+---
+
+### Micronutrient Tracking (Not Implemented)
+Given the user views nutrient data, when the daily summary loads, then micronutrient data would be displayed  
+
+Given intake is below recommended levels, when displayed, then deficiencies would be indicated  
+
+(Note: Not implemented due to limited API support and prioritisation of core features)
+
+---
 
 ### Weekly Trends
-- Given the user has logged data over multiple days, when they select a weekly view, then the system must display trends in calorie and macro intake  
-- Given trend data is available, when displayed, then it must be visually clear and easy to interpret  
+Given the user has logged data over multiple days, when they view weekly data, then trends must be displayed  
 
-### Onboarding Personalisation (Added – Sprint 2)
-- Given the user signs up successfully, when redirected to the quiz, then they must be able to select a goal  
-- Given a goal is selected, when the quiz is submitted, then it must be stored in the database  
-- Given a goal is stored, when the system displays insights, then they must be contextualised based on that goal  
+Given trend data is available, when displayed, then it must be clear and easy to interpret  
+
+---
+
+### Onboarding Personalisation
+Given the user signs up, when redirected to the quiz, then they must be able to select a goal  
+
+Given a goal is selected, when submitted, then it must be stored  
+
+Given a goal exists, when insights are displayed, then they must be contextualised  
 
 ---
 
 ## Persona 2 – Professional Nutrition Coach
 
 ### Weekly Client Summary
-- Given a client has logged meals, when the coach opens their profile, then a weekly summary must be displayed including total calories and macro distribution  
-- Given multiple weeks of data exist, when trends are viewed, then changes over time must be displayed  
+Given a client has logged meals, when the coach views their profile, then a weekly summary must be displayed  
 
-### Client Dashboard Overview
-- Given multiple clients exist, when the coach opens the dashboard, then all clients must be displayed with a status indicator  
-- Given client data is available, when displayed, then the dashboard must provide a high-level overview  
-
-### Missing Log Indicator
-- Given a client has not logged meals for more than 24 hours, when the dashboard loads, then the system must clearly flag missing logs  
-- Given incomplete data exists, when viewed, then the system must display a warning or indicator  
+Given multiple weeks exist, when viewed, then trends must be shown  
 
 ---
 
-## Persona 3 – Vegan, Gluten-Free Student
+### Client Dashboard Overview
+Given multiple clients exist, when the dashboard loads, then all clients must be displayed  
 
-### Dietary Meal Suggestions
-- Given dietary filters are applied, when the user searches for meals, then only meals matching vegan and gluten-free criteria must be displayed  
+Given client data exists, when displayed, then it must provide a high-level overview  
 
-### Simple Vegan Targets
-- Given the user sets nutrition targets, when saved, then the system must store and apply them  
-- Given the user views their targets, when accessed, then they must be clearly displayed  
+---
 
-### Key Nutrient Highlighting
-- Given the user views daily intake, when the page loads, then key nutrients (protein, iron, B12) must be highlighted  
-- Given intake is below recommended levels, when displayed, then deficiencies must be clearly indicated  
+### Missing Log Indicator
+Given a client has not logged meals, when the dashboard loads, then the system must display a missing log indicator  
 
-### Branded Food Logging
-- Given the user searches for branded food, when selecting a product, then nutritional information must autofill  
-- Given branded data exists, when displayed, then it must be accurate and complete  
+Given incomplete data exists, when viewed, then a warning must be shown  
 
-### Personalised Setup (Added – Sprint 2)
-- Given the user signs up, when completing the quiz, then they must be able to enter personal data  
-- Given personal data is entered, when submitted, then it must be stored for later use  
-- Given personal data exists, when recommendations are generated, then they must be tailored accordingly  
+---
+
+## Persona 3 – Vegan Student
+
+### Dietary Meal Suggestions (Updated)
+Given the user searches for meals, when results are returned, then only vegan meals must be displayed  
+
+Given results are displayed, when viewed, then they must be relevant and usable  
+
+---
+
+### Simple Vegan Targets (Updated)
+Given the user signs up, when completing the quiz, then they must input personal data  
+
+Given data is submitted, when processed, then the system must calculate calorie and macro targets  
+
+Given targets are generated, when displayed, then they must be visible in the dashboard  
+
+---
+
+### Key Nutrient Highlighting (Not Implemented)
+Given the user views intake data, when displayed, then key nutrients would be highlighted  
+
+Given intake is low, when displayed, then deficiencies would be indicated  
+
+(Note: Not implemented due to data limitations and prioritisation)
+
+---
+
+### Branded Food Logging (Updated)
+Given the user creates a meal, when ingredients are added, then it must be saved  
+
+Given a saved meal exists, when selected, then it must be logged quickly  
+
+Given saved meals are reused, when added, then nutritional data must populate  
+
+---
+
+### Personalised Setup
+Given the user signs up, when completing the quiz, then they must enter personal data  
+
+Given data is submitted, when saved, then it must be stored for later use  
 
 ---
 
 ## Persona 4 – Busy Working Parent
 
 ### Fast Food Search
-- Given the user searches for food, when results appear, then items must be selectable and loggable quickly  
-
-### Weekly Calorie Summary
-- Given the user views weekly data, when accessed, then total calorie intake must be displayed clearly  
-
-### Saved Meals
-- Given the user saves a meal, when selected again, then it must be logged quickly without re-entry  
-
-### Simple Macro Breakdown
-- Given the user views nutrition data, when displayed, then protein, carbs, and fats must be clearly labelled  
-
-### Quick Recipes
-- Given the user searches for recipes, when results appear, then prep time must be clearly shown  
-
-### Optional Onboarding (Added – Sprint 2)
-- Given the user signs up, when presented with the quiz, then they must have the option to skip  
-- Given the user skips the quiz, when proceeding, then the system must allow access without requiring input  
+Given the user searches for food, when results appear, then items must be selectable quickly  
 
 ---
 
-## Persona 5 – Undergraduate Student (Weight Loss)
+### Weekly Calorie Summary
+Given the user views weekly data, when accessed, then calorie intake must be displayed clearly  
+
+---
+
+### Saved Meals
+Given the user saves a meal, when selected again, then it must be logged quickly  
+
+---
+
+### Simple Macro Breakdown
+Given the user views nutrition data, when displayed, then macros must be clearly labelled  
+
+---
+
+### Quick Recipes (Updated)
+Given the user searches for recipes, when results appear, then they must be searchable by ingredients  
+
+Given recipes are displayed, when viewed, then they must match the user's input  
+
+---
+
+### Optional Onboarding
+Given the user signs up, when presented with onboarding, then they must have the option to skip  
+
+Given onboarding is skipped, when proceeding, then access must still be granted  
+
+---
+
+## Persona 5 – Undergraduate Student
 
 ### Daily Food Logging
-- Given the user logs food, when saved, then it must be stored in the database  
+Given the user logs food, when saved, then it must be stored  
+
+---
 
 ### Daily Calorie Total
-- Given the user logs meals, when viewed, then total daily calories must be displayed  
+Given the user logs meals, when viewed, then total calories must be displayed  
 
-### Daily Goal Setting
-- Given the user sets a calorie goal, when saved, then it must persist across sessions  
+---
 
-### Weight & Calorie History
-- Given historical data exists, when viewed, then trends must be displayed over time  
+### Daily Goal Setting (Updated)
+Given the user signs up, when completing the quiz, then a calorie target must be calculated  
 
-### Goal-Based Setup (Added – Sprint 2)
-- Given the user signs up, when completing the quiz, then they must be able to set a goal  
-- Given a goal is set, when data is displayed, then calorie tracking must be contextualised based on that goal  
+Given a target exists, when displayed, then it must be used for tracking  
+
+---
+
+### Weight & Calorie History (Updated)
+Given historical data exists, when viewed, then calorie and macro trends must be displayed  
+
+Given trends are shown, when viewed, then they must support progress tracking  
+
+---
+
+### Goal-Based Setup
+Given the user signs up, when completing the quiz, then they must set a goal  
+
+Given a goal exists, when data is displayed, then it must be contextualised  
 
 ---
 
 ## Persona 6 – Dietician
 
-### Filter Client Diaries
-- Given multiple clients exist, when the dashboard loads, then clients must be displayed in a searchable list  
+### Filter Client Diaries (Updated)
+Given multiple clients exist, when the dashboard loads, then clients must be displayed  
 
-### Nutrient Trend Summaries
-- Given client data exists, when viewed, then nutrient trends must be displayed over time  
+Given a client is selected, when accessed, then summary data must be shown  
 
-### Personalised Recommendations
-- Given a dietician reviews client data, when creating recommendations, then they must be linked to relevant meals and data  
+---
+
+### Nutrient Trend Summaries (Updated)
+Given client data exists, when viewed, then trends must be displayed  
+
+Given trends are shown, when viewed, then they must support quick assessment  
+
+---
+
+### Personalised Recommendations (Updated)
+Given a dietician sends a message, when submitted, then it must be delivered to the client  
+
+Given messages exist, when viewed, then they must appear in a conversation  
 
 ---
 
 ## Persona 7 – Elderly User
 
 ### Accessible Interface
-- Given the user interacts with the system, when performing tasks, then the interface must be clear, readable, and simple  
-
-### Guided Logging
-- Given the user logs meals, when input is incomplete, then clear error messages must be displayed  
-- Given the user completes an action, when processed, then a confirmation message must be shown  
-
-### Simple Daily Summary
-- Given the user views summaries, when displayed, then information must be easy to understand and non-technical  
-
-### Simple Setup Process
-- Given the user signs up, when presented with onboarding, then it must be simple and optional  
-- Given the user skips onboarding, when continuing, then the system must not restrict access  
+Given the user interacts with the system, when using features, then the interface must be clear and readable  
 
 ---
+
+### Guided Logging
+Given the user logs meals, when input is incomplete, then errors must be shown  
+
+Given an action is completed, when processed, then confirmation must be displayed  
+
+---
+
+### Simple Daily Summary
+Given the user views summaries, when displayed, then information must be easy to understand  
+
+---
+
+### Simple Setup Process
+Given the user signs up, when presented with onboarding, then it must be simple and optional  
+
+Given onboarding is skipped, when continuing, then access must not be restricted  
