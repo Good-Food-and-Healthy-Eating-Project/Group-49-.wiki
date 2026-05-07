@@ -2,7 +2,7 @@
 
 **Date:** 26/03/2026  
 **Location:** William Bragg  
-**Time:** Not specified  
+**Time:** 02:00 
 
 ## Attendance
 **Present:** All  
