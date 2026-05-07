@@ -29,28 +29,27 @@
 
 ### B. Testing
 - Tianqi completed testing to a high standard and was happy to continue testing new features.
-- The team decided that Tianqi would continue handling testing rather than test your own feature thoroughly.
+- We decided that Tianqi would continue handling testing rather than test your own feature thoroughly.
 
 ---
 
-### C. Sprint 3 Task Allocation
-- Henry: Recipe page  
-- Tianqi: Testing  
-- Luca: Professional login  
-- Lewis: Messaging system  
-- Fareedah: Select professional page  
-
----
-
-### D. Sprint 3 and Sprint 4 Planning
+### C. Sprint 3 and Sprint 4 Planning
 - Sprint 3 and Sprint 4 were planned together  
 - This was done because communication over Easter would be less frequent and harder  
 
 ---
 
-### E. Unresolved Issues
+### D. Unresolved Issues
 - Documentation still needs to be completed  
 - Repository folder organisation is starting to become inconsistent and messy  
+
+---
+Sprint 3 Task Allocation
+- Henry: Recipe page  
+- Tianqi: Testing  
+- Luca: Professional login  
+- Lewis: Messaging system  
+- Fareedah: Select professional page  
 
 ---
 
