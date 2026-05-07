@@ -7,12 +7,24 @@
 - Database (Test): H2 Database 2.2.224
 - ORM: Exposed
 
+### Types of Testing
+
+The testing approach combined:
+
+- Unit testing (service-level logic)
+- Integration testing (routing and full application flows)
+- System testing (end-to-end user scenarios)
+
+This ensured both individual components and overall system behaviour were validated.
+
 ## Testing Strategy
 The testing strategy focused on checking the main functions of the Diet Tracker application through automated tests. The tests covered database operations, service logic, routing behaviour, authentication, and important user flows.
 
 The application was tested using JUnit 5 and Ktor `testApplication`. Test data was inserted into an H2 in-memory database before each test, which made the tests repeatable and independent from the production database. For routes that required login, `HttpCookies` was used to preserve user sessions between requests.
 
 The tests included both positive cases and negative cases. Positive tests checked that valid user actions worked correctly, such as logging in, viewing pages, adding food and adding recipes. Negative and boundary tests checked invalid input, missing parameters and  unauthenticated access.
+
+Testing was guided by acceptance criteria, with test cases designed to verify that each feature met its defined requirements. In some cases, acceptance criteria were referenced directly in test cases, to allow for the team to easily identify which features have been tested.
 
 ## Database Testing
 Database tests covered the main tables and relationships in the system.
@@ -54,5 +66,14 @@ Protected routes across the application were also tested to ensure that unauthen
 Finally, validation scenarios were included to test edge cases such as duplicate account registration and invalid input during sign-up. These tests ensured that the system handled user errors robustly and maintained data integrity.
 
 Overall, the testing approach combined integration testing of real application routes with validation of key edge cases, providing confidence in the correctness, security, and reliability of the system.
+
+## User Flow Testing (UX testing)
+
+Key user flows were tested to ensure the system worked correctly from an end-user perspective, including:
+
+- user registration and login
+- logging food and viewing diary entries
+- navigating dashboards
+- professional-client interaction and messaging
 
 
