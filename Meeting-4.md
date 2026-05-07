@@ -61,7 +61,7 @@ All members present
 
 | Task | Responsible |
 |------|------------|
-| Food input | Fareedah |
+| Client Dash | Fareedah |
 | Recipe page | Henry |
 | Database | Lewis |
 | Auth system | Luca |
