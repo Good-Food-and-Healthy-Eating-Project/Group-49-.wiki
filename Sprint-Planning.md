@@ -1,13 +1,14 @@
 ## Sprint 1 
 
 ### Aims
-- Aiming for an Minimal viable product
+- Aiming to establish initial system structure.
 - User can sign up then login and see basic recipes.
 ### Details:
 - Database setup
 - User Authentication
 - Recipes page
 - General client dash to navigate to recipes page
+- Base frontend design
 
 ### UX testing after sprint
 [UX testing sprint 1](UX-testing-1)
