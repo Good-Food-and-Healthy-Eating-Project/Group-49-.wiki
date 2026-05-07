@@ -91,7 +91,7 @@ If time allows, the system may expand to include:
 ### UX and UI Design
 
 - [Wireframes & UI Design](UI-Design-Wireframes)
-- [Accessibility considerations + WCAG testing](Accessibility-Changes)
+- [Accessibility considerations + WCAG testing](Accessibility-Considerations)
 ### 
 - [Database Diagram](Database-Diagram)
 - [UX Testing](UX-Testing)
