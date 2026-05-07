@@ -8,7 +8,7 @@ Features were implemented iteratively based on:
 - system requirements from the specification
 
 See detailed reasoning and prioritisation:
-→ [[Sprint-Planning-iterations]]
+→ [[Sprint-Planning]]
 
 ---
 
