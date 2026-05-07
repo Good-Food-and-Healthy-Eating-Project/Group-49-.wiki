@@ -2,8 +2,7 @@
 
 **Date:** 16/04/2026  
 **Location:** Online  
-**Time:** Not specified  
-
+**Time:** 10:00(am)
 ## Attendance
 **Present:** All  
 
