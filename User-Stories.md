@@ -1,4 +1,4 @@
-[See how these were implemented and used to drive development](User-stories-feature-mapping)
+[See how these were implemented and used to drive development](User-Stories‐feature-mapping)
 # Persona 1 – Competitive Athlete
 
 ## Macro Comparison
