@@ -78,7 +78,7 @@ If time allows, the system may expand to include:
 - [Personas](Personas)
 ### 
 - [User Stories](User-Stories)
-- [User Stories -> feature mapping](User-Stories-feature-mapping)
+- [User Stories -> feature mapping](User-Stories‐feature-mapping)
 - [User Stories -> updated](User-Stories-Updated)
 ### 
 - [Job Stories](Job-Stories)
