@@ -56,7 +56,7 @@
 
 ---
 
-### F. Task Allocation
+### Task Allocation
 - Henry: Recipes page review system  
 - Tianqi: Testing the new features, including Food Diary, professional sign-up and login, food diary day, professional dashboard, and recipes page  
 - Luca: Save meal feature and improve the landing page UI to fit the new professional login  
@@ -65,7 +65,7 @@
 
 ---
 
-### G. Unresolved Issues
+### Unresolved Issues
 - Front-end consistency  
 - WCAG checks  
 - Documentation  
