@@ -42,7 +42,7 @@
 - The team agreed that retrospectives should be included as part of the sprint review process  
 ---
 
-Task Allocation
+### Task Allocation
 - Henry: Recipe page  
 - Tianqi: Landing page  
 - Fareedah: Dashboard  
@@ -51,7 +51,7 @@ Task Allocation
 
 ---
 
-## Decisions Made
+### Decisions Made
 
 | Issue | Decision | Rationale |
 |------|--------|----------|
