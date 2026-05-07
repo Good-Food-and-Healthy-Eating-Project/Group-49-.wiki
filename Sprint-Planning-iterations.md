@@ -19,7 +19,7 @@ See detailed reasoning and prioritisation:
 - Allow users to sign up, log in, and access core pages
 
 ### Details
-- Database setup → [[User Stories feature mapping]]
+- Database setup → [[User-Stories-feature-mapping]]
 - User authentication (login/signup) → [[User Stories feature mapping]]
 - Basic recipes page → [[User Stories feature mapping]]
 - Initial client dashboard (navigation) → [[User Stories feature mapping]]
