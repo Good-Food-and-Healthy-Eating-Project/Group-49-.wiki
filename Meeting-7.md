@@ -44,7 +44,7 @@
 - Repository folder organisation is starting to become inconsistent and messy  
 
 ---
-Sprint 3 Task Allocation
+### Sprint 3 Task Allocation
 - Henry: Recipe page  
 - Tianqi: Testing  
 - Luca: Professional login  
