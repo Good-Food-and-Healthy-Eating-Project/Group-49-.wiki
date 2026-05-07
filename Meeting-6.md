@@ -40,9 +40,9 @@ Goal:
 ### D. Task Allocation
 - Recipe page → Henry  
 - Landing page → Tianqi  
-- Dashboard → Fareedah  
+- Client Dashboard( extend functionality ) → Fareedah  
 - Food input → Luca  
-- Diary → Lewis  
+- Food Diary → Lewis  
 
 ---
 
