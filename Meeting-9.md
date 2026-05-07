@@ -2,7 +2,7 @@
 
 **Date:** 27/04/2026  
 **Location:** William Bragg  
-**Time:** Not specified  
+**Time:** 2pm 
 
 ## Attendance
 **Present:** All  
