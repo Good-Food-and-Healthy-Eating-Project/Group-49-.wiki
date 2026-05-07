@@ -182,6 +182,74 @@ Following these improvements:
 - No critical accessibility errors remained  
 - Remaining issues were minor or resolved  
 
+## WCAG Alignment
+
+Accessibility improvements were guided by the Web Content Accessibility Guidelines (WCAG 2.1), particularly focusing on key principles:
+
+---
+
+### 1. Colour Contrast  
+**WCAG 1.4.3 – Contrast (Minimum)**
+
+- Ensures sufficient contrast between text and background  
+- Improved readability for users with visual impairments  
+
+**How this was applied:**
+- Updated colour palette  
+- Increased contrast ratios across UI elements  
+
+---
+
+### 2. Semantic HTML & Interactive Elements  
+**WCAG 4.1.2 – Name, Role, Value**  
+**WCAG 2.1.1 – Keyboard Accessibility**
+
+- Ensures interactive elements are correctly defined and accessible  
+- Allows assistive technologies to interpret elements properly  
+
+**How this was applied:**
+- Replaced `<div>` elements with `<button>` elements  
+- Removed incorrect ARIA roles  
+- Retained `aria-label` for icon-only controls  
+
+---
+
+### 3. Keyboard Navigation  
+**WCAG 2.1.1 – Keyboard**  
+**WCAG 2.4.3 – Focus Order**
+
+- Ensures all functionality is accessible via keyboard  
+- Maintains logical navigation order  
+
+**How this was applied:**
+- Ensured all interactive elements were reachable using the Tab key  
+- Maintained consistent navigation structure across pages  
+
+---
+
+### 4. Landmark Structure  
+**WCAG 1.3.1 – Info and Relationships**  
+**WCAG 2.4.1 – Bypass Blocks**
+
+- Helps screen reader users navigate page structure efficiently  
+
+**How this was applied:**
+- Introduced `<main>` landmark  
+- Structured pages to separate navigation and primary content  
+
+---
+
+### 5. Heading Structure  
+**WCAG 1.3.1 – Info and Relationships**  
+**WCAG 2.4.6 – Headings and Labels**
+
+- Ensures content is logically structured  
+- Improves navigation for assistive technologies  
+
+**How this was applied:**
+- Implemented consistent heading hierarchy (H1 → H2 → H3)  
+- Ensured headings clearly describe page content  
+
 ---
 
 ## Limitations of Automated Testing
