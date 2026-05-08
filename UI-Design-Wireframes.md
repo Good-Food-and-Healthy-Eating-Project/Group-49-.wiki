@@ -214,6 +214,8 @@ In the first iteration, the client overview page was designed to present basic c
 
 ### Iteration 2
 
+<img width="742" height="502" alt="image" src="https://github.com/user-attachments/assets/dc31bd98-fc6f-41ef-9298-f392f6354f12" />
+
 In the second iteration, the dashboard was significantly refined to better support professional users, such as nutrition coaches, by improving clarity, usability, and decision-making efficiency. High-level summary cards were introduced to provide immediate insights, such as the number of days on track, current daily status, and indicators like “Off Track” or “Missing Log,” reducing the need for manual interpretation. A 7-day trend graph was added to visualise calorie intake and macronutrient patterns over time, including a target reference line, allowing professionals to quickly identify trends and fluctuations. The layout was reorganised into clear sections to improve visual hierarchy, ensuring that key information is easily accessible at a glance. Additionally, actionable functionality, such as a “Send Advice” feature, was incorporated to align the interface with professional workflows. Overall, this iteration transformed the page from a basic data display into a more effective decision-support tool, improving the ability to monitor client progress, identify issues, and respond appropriately.
 
 ## Messaging page
