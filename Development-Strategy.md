@@ -31,6 +31,8 @@ This ensured that the system met its primary goals before extending functionalit
 
 Git was used for version control, with features developed on separate branches and merged into a shared development branch.
 
+Our branching strategy followed a structured workflow to support organised and reliable development. Separate branches were used for different types of work, including feature, bug, and chore branches, allowing tasks to be developed independently without affecting the main codebase. Each feature was developed and manually tested within its own branch to ensure functionality before integration. Changes were then submitted via pull requests to the dev branch, where integration testing was carried out to ensure compatibility with other components and to identify any conflicts or issues. The main branch was reserved for stable, fully tested code, and was only updated once all features were completed, integrated, and verified to be working correctly within the dev environment. This approach helped maintain code quality, reduce errors, and support collaborative development.
+
 Pull requests were used for all changes, and each pull request was reviewed by at least one other team member before being merged.
 
 This ensured:
