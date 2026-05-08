@@ -74,7 +74,7 @@ Key user flows were tested to ensure the system worked correctly from an end-use
 - user registration and login
 - logging food and viewing diary entries
 - navigating dashboards
-- professional-client interaction and messaging
+- professional-client selection
 
 ## Test Coverage
 
