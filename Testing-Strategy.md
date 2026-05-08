@@ -76,4 +76,17 @@ Key user flows were tested to ensure the system worked correctly from an end-use
 - navigating dashboards
 - professional-client interaction and messaging
 
+## Test Coverage
+
+Automated test coverage reports were generated throughout development to monitor testing effectiveness and identify untested areas of the system.
+
+Current coverage results:
+- Class coverage: 81%
+- Method coverage: 85%
+- Line coverage: 77%
+
+Coverage was highest within the routing, services, and models layers, which contained the majority of the application's core functionality. Some lower coverage percentages were primarily related to configuration code, simple data structures, and non-critical branches that did not require extensive testing.
+
+<img width="1162" height="305" alt="image" src="https://github.com/user-attachments/assets/100f8e5b-bd3a-485d-932a-fa0736297985" />
+
 
