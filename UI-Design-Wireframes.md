@@ -206,11 +206,11 @@ We slightly changed the orientation of the layout by placing today’s progress 
 The weekly trend graph was included on the client dashboard to provide a clearer, more immediate view of short-term progress, which differs from the monthly view that focuses on longer-term summaries. While the monthly view shows overall adherence, the weekly graph highlights recent patterns and fluctuations in calorie intake, making it easier for users to quickly identify changes in behaviour. This allows clients to respond more promptly to any issues, supporting more effective self-monitoring and making the data more actionable on a day-to-day basis.
 
 ## Professionals View Client details page 
-###Iteration 1
+### Iteration 1
 
 In the first iteration, the client overview page was designed to present basic client information alongside simple progress tracking features. This included displaying user details such as name, goal, and calorie target, a monthly summary showing the number of days on track, and a calendar view using colour indicators to represent whether daily targets were met. While this provided a straightforward overview of client adherence, it relied heavily on manual interpretation, as professionals needed to count and analyse individual days to understand progress. Additionally, there was no clear visual hierarchy or trend analysis, making it difficult to quickly identify patterns or prioritise attention, and the layout was relatively text-heavy and less structured.
 
 
-###Iteration 2
+### Iteration 2
 
 In the second iteration, the dashboard was significantly refined to better support professional users, such as nutrition coaches, by improving clarity, usability, and decision-making efficiency. High-level summary cards were introduced to provide immediate insights, such as the number of days on track, current daily status, and indicators like “Off Track” or “Missing Log,” reducing the need for manual interpretation. A 7-day trend graph was added to visualise calorie intake and macronutrient patterns over time, including a target reference line, allowing professionals to quickly identify trends and fluctuations. The layout was reorganised into clear sections to improve visual hierarchy, ensuring that key information is easily accessible at a glance. Additionally, actionable functionality, such as a “Send Advice” feature, was incorporated to align the interface with professional workflows. Overall, this iteration transformed the page from a basic data display into a more effective decision-support tool, improving the ability to monitor client progress, identify issues, and respond appropriately.
