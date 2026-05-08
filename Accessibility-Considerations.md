@@ -136,32 +136,7 @@ Some pages lacked a clear heading hierarchy.
 
 **After:**
 <button class="heart" aria-label="Add to favourites">❤️</button>
----
 
-### Landmark Structure
-
-**Before:**
-"""
-<body>
-  <div class="container">
-    <h1>Create Professional Account</h1>
-    <form>
-      ...
-    </form>
-  </div>
-</body>
-"""
-**After:**
-<body>
-  <main>
-    <div class="container">
-      <h1>Create Professional Account</h1>
-      <form>
-        ...
-      </form>
-    </div>
-  </main>
-</body>
 ---
 
 ## Validation Results
@@ -179,8 +154,23 @@ Following these improvements:
 <td><img src="https://github.com/user-attachments/assets/2986f3df-568e-41be-91ea-089bf5802762" width="450"></td>
 </tr>
 </table>
+- WAVE Accessibility Scores
+<table>
+<tr>
+<td align="center"><b>Before</b></td>
+<td align="center"><b>After</b></td>
+</tr>
+<tr>
+<td><img src = "https://github.com/user-attachments/assets/05bbf016-1d16-46be-b5b2-6797b8ddabc4" width="450" /></td>
+<td><<img src="https://github.com/user-attachments/assets/a18fc458-cf9b-45f8-a312-87315e3e497b" width="450" />></td>
+</tr>
+</table>
+
 - No critical accessibility errors remained  
 - Remaining issues were minor or resolved  
+
+
+
 
 ## WCAG Alignment
 
