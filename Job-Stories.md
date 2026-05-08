@@ -1,4 +1,4 @@
-Job stories were used alongside user stories to understand user context and refine user stories throughout development.
+Job stories were used alongside user stories to understand user context and refine user stories throughout development. These were mostly combined into similar features.
 
 ---
 
