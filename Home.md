@@ -43,7 +43,7 @@ Users may avoid cooking due to:
 - Low confidence in cooking skills
 
 ### Cooking Support Features
-The system may include:
+The system includes:
 - Recommendations for **nutritious meals**
 - Detailed **recipes and preparation instructions**
 - Search functionality based on **available ingredients**
@@ -64,11 +64,12 @@ The system aims to:
 
 ## Future Enhancements
 If time allows, the system may expand to include:
-- Advanced analytics and insights
-- Personalised meal planning
-- Community features (e.g., recipe sharing, ratings)
-
----
+- Professionals can set goals for clients 
+- Tracking of micronutrients for clients 
+- Enhanced recipe recommendations for an increased variety of dietary requirements
+- Logging branded or prepackaged food 
+- Recommend meals based on affordability and prep time
+- Ability to track weight history over time to measure progress for users, so it can be measured against food input.
 
 ---
 
