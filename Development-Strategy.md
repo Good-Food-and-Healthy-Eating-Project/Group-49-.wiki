@@ -1,5 +1,3 @@
-## Development Strategy
-
 The system was developed using an iterative and incremental approach, with features implemented across multiple sprints based on prioritised user and job stories.
 
 ---
