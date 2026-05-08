@@ -50,10 +50,51 @@ Messaging was added so clients and professionals could talk to each other in the
 
 The client-professional link table was updated with a consent_given field. We added this so the system could record whether a client had agreed to share their data with a professional. This made the professional linking feature clearer and made sure there was a record of the client giving permission.
 
+## Relationship Notes / Class Structure
 
+- Each `User` is assigned a role through the `user_roles` table.
+- A user can act as either a `Client` or a `Professional`.
 
+- The `clients` table extends the base `users` table with additional health-related information including age, gender, weight, height, goals, and daily calorie targets.
 
+- The `professionals` table extends the base `users` table with professional-specific information such as organisation, job title, and biography.
 
+- The relationship between clients and professionals is managed through the `client_professional_link` table.  
+  Initially, the system design supported a many-to-many relationship where clients could be linked to multiple professionals. During development, this was simplified to a one-to-many relationship to better match the intended user flow and reduce unnecessary complexity.
 
+  In the final design:
+  - one professional can manage multiple clients
+  - each client is linked to only one professional
 
+  The table also stores whether consent has been given by the client, which is the only condition in which a link can be formed.
 
+- A client can create multiple `food_logs`. Each food log stores information about a meal entry including the meal type, notes, and log date.
+
+- Each `food_log` can contain multiple `food_log_items`.
+
+  Each `food_log_item` links:
+  - one food log
+  - one food item
+  - and a quantity value
+
+- The `foods` table stores nutritional information for foods, including macronutrient data such as calories, protein, carbohydrates, and fats per 100g.
+
+  > The table was designed to support additional nutritional fields for future expansion.
+
+- Recipes are stored in the `recipes` table. Recipes contain metadata such as category, area, thumbnail image, and instructions.
+
+- The `recipe_ingredients` table creates a many-to-many relationship between `recipes` and `foods`, allowing recipes to contain multiple food ingredients and foods to appear in multiple recipes.
+
+- Users can save favourite recipes through the `user_favourite_recipes` table.
+
+- Users can leave ratings and comments on recipes through the `recipe_reviews` table.
+
+- Clients can save meals using the `saved_meals` table by adding multiple ingredients and saving them under a custom name.
+
+- Individual foods within saved meals are stored in the `saved_meal_foods` table, creating a relationship between saved meals and foods.
+
+- Communication between clients and professionals is handled through the `chats` and `messages` tables.
+
+  - A chat links one client and one professional
+  - A chat can contain multiple messages
+  - Messages store sender information, timestamps, and read status
