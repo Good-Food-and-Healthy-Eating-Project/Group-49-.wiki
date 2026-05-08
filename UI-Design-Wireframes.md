@@ -219,4 +219,9 @@ In the first iteration, the client overview page was designed to present basic c
 In the second iteration, the dashboard was significantly refined to better support professional users, such as nutrition coaches, by improving clarity, usability, and decision-making efficiency. High-level summary cards were introduced to provide immediate insights, such as the number of days on track, current daily status, and indicators like “Off Track” or “Missing Log,” reducing the need for manual interpretation. A 7-day trend graph was added to visualise calorie intake and macronutrient patterns over time, including a target reference line, allowing professionals to quickly identify trends and fluctuations. The layout was reorganised into clear sections to improve visual hierarchy, ensuring that key information is easily accessible at a glance. Additionally, actionable functionality, such as a “Send Advice” feature, was incorporated to align the interface with professional workflows. Overall, this iteration transformed the page from a basic data display into a more effective decision-support tool, improving the ability to monitor client progress, identify issues, and respond appropriately.
 
 ## Messaging page
+
+### Iteration 1
+
 <img width="450" height="280" alt="messages" src="https://github.com/user-attachments/assets/41b72fe2-c705-4989-b95f-928147443a15" />
+
+This is our only iteration of the messages page. It was designed to let clients and professionals communicate within the app. We took inspiration from other messenger apps. It included a chat list on the left and a main conversation area on the right, with sent and received messages shown on opposite sides to make the conversation easier to follow. The page included the basic features needed, such as selecting a chat, typing a response, and sending a message.
